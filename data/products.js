@@ -74,27 +74,167 @@ window.PRODUCTS = [
     ]
   },
   {
-    id: "frlsh-copper-wire",
-    name: "PureCopper FR-LSH House Wire",
-    brand: "Polycab / Finolex",
+    id: "polycab-primma-075",
+    name: "POLYCABPRIMMA LF-FR 0.75 Sq. MM",
+    brand: "Polycab",
+    series: "Polycab Primma",
     category: "Wires & MCB",
-    badge: "ISI Certified",
-    tagline: "99.97% pure electrolytic copper. Flame retardant, low smoke.",
+    badge: "LF-FR • 90m",
+    tagline: "90 Meters • Lead-Free Flame Retardant electrolytic copper house wire.",
     description:
-      "Precision-drawn multi-strand annealed copper conductor insulated with triple-layer FR-LSH PVC for maximum thermal endurance and residential safety.",
-    image: "images/product-wires.jpg",
+      "Polycab Primma LF-FR 0.75 Sq. MM single-core flexible house wire (90 Meters coil) with 99.97% pure electrolytic copper and lead-free flame-retardant PVC insulation.",
+    image: "images/polycab/075-red.webp",
+    stageContain: true,
     cardTheme: "light",
     variants: [
-      { label: "1.0 sq.mm • 90m Coil", price: 1180, mrp: 1490 },
-      { label: "1.5 sq.mm • 90m Coil", price: 1720, mrp: 2150 },
-      { label: "2.5 sq.mm • 90m Coil", price: 2790, mrp: 3450 },
-      { label: "4.0 sq.mm • 90m Coil", price: 4290, mrp: 5250 }
+      { label: "Copper Yellow", skuName: "POLYCABPRIMMA LF-FR 0.75 Sq. MM 90 Meters, Copper Yellow", price: 3550, image: "images/polycab/075-yellow.webp", colorHex: "#eab308" },
+      { label: "Copper Red", skuName: "POLYCABPRIMMA LF-FR 0.75 Sq. MM 90 Meters, Copper Red", price: 3550, image: "images/polycab/075-red.webp", colorHex: "#dc2626" },
+      { label: "Copper Blue", skuName: "POLYCABPRIMMA LF-FR 0.75 Sq. MM 90 Meters, Copper Blue", price: 3550, image: "images/polycab/075-blue.webp", colorHex: "#2563eb" },
+      { label: "Copper Green", skuName: "POLYCABPRIMMA LF-FR 0.75 Sq. MM 90 Meters, Copper Green", price: 3550, image: "images/polycab/075-green.webp", colorHex: "#16a34a" },
+      { label: "Copper Black", skuName: "POLYCABPRIMMA LF-FR 0.75 Sq. MM 90 Meters, Copper Black", price: 3550, image: "images/polycab/075-black.webp", colorHex: "#1d1d1f" }
     ],
     specs: [
-      "Conductor: 99.97% Pure Electrolytic Copper",
-      "Standard: IS 694:2010 Certified",
-      "Insulation: High Oxygen Index FR-LSH",
-      "Coil Length: 90 Meters Sealed Pack"
+      "Conductor Size: 0.75 Sq. MM (99.97% Pure Copper)",
+      "Coil Length: 90 Meters",
+      "Insulation: Lead-Free Flame Retardant (LF-FR)",
+      "Available Colors: Yellow, Red, Blue, Green, Black"
+    ]
+  },
+  {
+    id: "polycab-primma-1",
+    name: "POLYCABPRIMMA LF-FR 1 Sq. MM",
+    brand: "Polycab",
+    series: "Polycab Primma",
+    category: "Wires & MCB",
+    badge: "LF-FR • 90m",
+    tagline: "90 Meters • Ideal for lighting & fan circuits with pure copper.",
+    description:
+      "Polycab Primma LF-FR 1 Sq. MM single-core house wire (90 Meters coil) engineered for residential lighting points, fan circuits, and low-smoke flame retardancy.",
+    image: "images/polycab/1-red.webp",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Copper Yellow", skuName: "POLYCABPRIMMA LF-FR 1 Sq. MM 90 Meters, Copper Yellow", price: 4500, image: "images/polycab/1-yellow.webp", colorHex: "#eab308" },
+      { label: "Copper Red", skuName: "POLYCABPRIMMA LF-FR 1 Sq. MM 90 Meters, Copper Red", price: 4500, image: "images/polycab/1-red.webp", colorHex: "#dc2626" },
+      { label: "Copper Blue", skuName: "POLYCABPRIMMA LF-FR 1 Sq. MM 90 Meters, Copper Blue", price: 4500, image: "images/polycab/1-blue.webp", colorHex: "#2563eb" },
+      { label: "Copper Green", skuName: "POLYCABPRIMMA LF-FR 1 Sq. MM 90 Meters, Copper Green", price: 4500, image: "images/polycab/1-green.webp", colorHex: "#16a34a" },
+      { label: "Copper Black", skuName: "POLYCABPRIMMA LF-FR 1 Sq. MM 90 Meters, Copper Black", price: 4500, image: "images/polycab/1-black.webp", colorHex: "#1d1d1f" },
+      { label: "Copper White", skuName: "POLYCABPRIMMA LF-FR 1 Sq. MM 90 Meters, Copper White", price: 4500, image: "images/polycab/1-white.webp", colorHex: "#f5f5f7" }
+    ],
+    specs: [
+      "Conductor Size: 1.0 Sq. MM (99.97% Pure Copper)",
+      "Coil Length: 90 Meters",
+      "Insulation: Lead-Free Flame Retardant (LF-FR)",
+      "Available Colors: Yellow, Red, Blue, Green, Black, White"
+    ]
+  },
+  {
+    id: "polycab-primma-15",
+    name: "POLYCABPRIMMA LF-FR 1.5 Sq. MM",
+    brand: "Polycab",
+    series: "Polycab Primma",
+    category: "Wires & MCB",
+    badge: "Bestseller • 90m",
+    tagline: "90 Meters • Most popular gauge for 6A sockets & room circuits.",
+    description:
+      "Polycab Primma LF-FR 1.5 Sq. MM house wire (90 Meters coil) designed for modular socket points, TV/refrigerator lines, and continuous thermal stability.",
+    image: "images/polycab/15-red.webp",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Copper Yellow", skuName: "POLYCABPRIMMA LF-FR 1.5 Sq. MM 90 Meters, Copper Yellow", price: 6600, image: "images/polycab/15-yellow.webp", colorHex: "#eab308" },
+      { label: "Copper Red", skuName: "POLYCABPRIMMA LF-FR 1.5 Sq. MM 90 Meters, Copper Red", price: 6600, image: "images/polycab/15-red.webp", colorHex: "#dc2626" },
+      { label: "Copper Blue", skuName: "POLYCABPRIMMA LF-FR 1.5 Sq. MM 90 Meters, Copper Blue", price: 6600, image: "images/polycab/15-blue.webp", colorHex: "#2563eb" },
+      { label: "Copper Green", skuName: "POLYCABPRIMMA LF-FR 1.5 Sq. MM 90 Meters, Copper Green", price: 6600, image: "images/polycab/15-green.webp", colorHex: "#16a34a" },
+      { label: "Copper Black", skuName: "POLYCABPRIMMA LF-FR 1.5 Sq. MM 90 Meters, Copper Black", price: 6600, image: "images/polycab/15-black.webp", colorHex: "#1d1d1f" },
+      { label: "Copper White", skuName: "POLYCABPRIMMA LF-FR 1.5 Sq. MM 90 Meters, Copper White", price: 6600, image: "images/polycab/15-white.webp", colorHex: "#f5f5f7" }
+    ],
+    specs: [
+      "Conductor Size: 1.5 Sq. MM (99.97% Pure Copper)",
+      "Coil Length: 90 Meters",
+      "Insulation: Lead-Free Flame Retardant (LF-FR)",
+      "Available Colors: Yellow, Red, Blue, Green, Black, White"
+    ]
+  },
+  {
+    id: "polycab-primma-25",
+    name: "POLYCABPRIMMA LF-FR 2.5 Sq. MM",
+    brand: "Polycab",
+    series: "Polycab Primma",
+    category: "Wires & MCB",
+    badge: "LF-FR • 90m",
+    tagline: "90 Meters • Heavy-duty wiring for 16A power points & appliances.",
+    description:
+      "Polycab Primma LF-FR 2.5 Sq. MM house wire (90 Meters coil) built for 16A power sockets, geysers, microwave ovens, and kitchen power circuits.",
+    image: "images/polycab/25-red.webp",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Copper Yellow", skuName: "POLYCABPRIMMA LF-FR 2.5 Sq. MM 90 Meters, Copper Yellow", price: 10500, image: "images/polycab/25-yellow.webp", colorHex: "#eab308" },
+      { label: "Copper Red", skuName: "POLYCABPRIMMA LF-FR 2.5 Sq. MM 90 Meters, Copper Red", price: 10500, image: "images/polycab/25-red.webp", colorHex: "#dc2626" },
+      { label: "Copper Blue", skuName: "POLYCABPRIMMA LF-FR 2.5 Sq. MM 90 Meters, Copper Blue", price: 10500, image: "images/polycab/25-blue.webp", colorHex: "#2563eb" },
+      { label: "Copper Green", skuName: "POLYCABPRIMMA LF-FR 2.5 Sq. MM 90 Meters, Copper Green", price: 10500, image: "images/polycab/25-green.webp", colorHex: "#16a34a" },
+      { label: "Copper Black", skuName: "POLYCABPRIMMA LF-FR 2.5 Sq. MM 90 Meters, Copper Black", price: 10500, image: "images/polycab/25-black.webp", colorHex: "#1d1d1f" }
+    ],
+    specs: [
+      "Conductor Size: 2.5 Sq. MM (99.97% Pure Copper)",
+      "Coil Length: 90 Meters",
+      "Insulation: Lead-Free Flame Retardant (LF-FR)",
+      "Available Colors: Yellow, Red, Blue, Green, Black"
+    ]
+  },
+  {
+    id: "polycab-primma-4",
+    name: "POLYCABPRIMMA LF-FR 4 Sq. MM",
+    brand: "Polycab",
+    series: "Polycab Primma",
+    category: "Wires & MCB",
+    badge: "LF-FR • 90m",
+    tagline: "90 Meters • High-load mains, AC lines & inverter sub-mains.",
+    description:
+      "Polycab Primma LF-FR 4 Sq. MM house wire (90 Meters coil) engineered for air conditioners, sub-main distribution feeds, and high-current residential loads.",
+    image: "images/polycab/4-red.webp",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Copper Yellow", skuName: "POLYCABPRIMMA LF-FR 4 Sq. MM 90 Meters, Copper Yellow", price: 16000, image: "images/polycab/4-yellow.webp", colorHex: "#eab308" },
+      { label: "Copper Red", skuName: "POLYCABPRIMMA LF-FR 4 Sq. MM 90 Meters, Copper Red", price: 16000, image: "images/polycab/4-red.webp", colorHex: "#dc2626" },
+      { label: "Copper Blue", skuName: "POLYCABPRIMMA LF-FR 4 Sq. MM 90 Meters, Copper Blue", price: 16000, image: "images/polycab/4-blue.webp", colorHex: "#2563eb" },
+      { label: "Copper Green", skuName: "POLYCABPRIMMA LF-FR 4 Sq. MM 90 Meters, Copper Green", price: 16000, image: "images/polycab/4-green.webp", colorHex: "#16a34a" },
+      { label: "Copper Black", skuName: "POLYCABPRIMMA LF-FR 4 Sq. MM 90 Meters, Copper Black", price: 16000, image: "images/polycab/4-black.webp", colorHex: "#1d1d1f" }
+    ],
+    specs: [
+      "Conductor Size: 4.0 Sq. MM (99.97% Pure Copper)",
+      "Coil Length: 90 Meters",
+      "Insulation: Lead-Free Flame Retardant (LF-FR)",
+      "Available Colors: Yellow, Red, Blue, Green, Black"
+    ]
+  },
+  {
+    id: "polycab-primma-6",
+    name: "POLYCABPRIMMA LF-FR 6 Sq. MM",
+    brand: "Polycab",
+    series: "Polycab Primma",
+    category: "Wires & MCB",
+    badge: "LF-FR • 90m",
+    tagline: "90 Meters • Heavy main supply & commercial DB feeder wire.",
+    description:
+      "Polycab Primma LF-FR 6 Sq. MM house wire (90 Meters coil) built for main meter-to-DB feeders, heavy AC units, and commercial electrical installations.",
+    image: "images/polycab/6-red.webp",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Copper Yellow", skuName: "POLYCABPRIMMA LF-FR 6 Sq. MM 90 Meters, Copper Yellow", price: 24100, image: "images/polycab/6-yellow.webp", colorHex: "#eab308" },
+      { label: "Copper Red", skuName: "POLYCABPRIMMA LF-FR 6 Sq. MM 90 Meters, Copper Red", price: 24100, image: "images/polycab/6-red.webp", colorHex: "#dc2626" },
+      { label: "Copper Blue", skuName: "POLYCABPRIMMA LF-FR 6 Sq. MM 90 Meters, Copper Blue", price: 24100, image: "images/polycab/6-blue.webp", colorHex: "#2563eb" },
+      { label: "Copper Green", skuName: "POLYCABPRIMMA LF-FR 6 Sq. MM 90 Meters, Copper Green", price: 24100, image: "images/polycab/6-green.webp", colorHex: "#16a34a" },
+      { label: "Copper Black", skuName: "POLYCABPRIMMA LF-FR 6 Sq. MM 90 Meters, Copper Black", price: 24100, image: "images/polycab/6-black.webp", colorHex: "#1d1d1f" }
+    ],
+    specs: [
+      "Conductor Size: 6.0 Sq. MM (99.97% Pure Copper)",
+      "Coil Length: 90 Meters",
+      "Insulation: Lead-Free Flame Retardant (LF-FR)",
+      "Available Colors: Yellow, Red, Blue, Green, Black"
     ]
   },
   {
