@@ -5,26 +5,568 @@
  */
 window.PRODUCTS = [
   {
-    id: "bldc-aeropro",
-    name: "AeroPro BLDC Smart Fan",
-    brand: "Atomberg / Crompton Series",
+    id: "atomberg-aris-contour",
+    name: "Atomberg Aris Contour Smart Fan",
+    brand: "Atomberg",
     category: "Fans",
-    badge: "Bestseller",
-    tagline: "Whisper-quiet 28W BLDC motor. Up to 65% energy savings.",
+    badge: "Smart IoT • 43% OFF",
+    tagline: "1200mm / 900mm • BLDC Smart Fan with IoT, Remote & Voice Control.",
     description:
-      "Engineered with an aerodynamic matte-finish blade profile and high-torque brushless DC motor. Runs 3x longer on inverter power with zero humming.",
-    image: "images/hero-fan.jpg",
+      "Flagship Atomberg Aris Contour Smart BLDC ceiling fan with silent airflow, app/voice control, and high-efficiency motor. Available in 1200mm & 900mm sweeps.",
+    image: "images/atomberg/aris-contour.jpg",
+    stageContain: true,
     cardTheme: "light",
     variants: [
-      { label: "1200mm • Pearl White", price: 3499, mrp: 4590 },
-      { label: "1200mm • Matte Titanium", price: 3799, mrp: 4890 },
-      { label: "1400mm • Pearl White", price: 4199, mrp: 5290 }
+      { label: "Marble White", skuName: "Atomberg Aris Contour Smart Ceiling Fan (Marble White • 1200mm)", price: 6899, mrp: 12300, colorHex: "#f5f5f7" },
+      { label: "Regent Grey", skuName: "Atomberg Aris Contour Smart Ceiling Fan (Regent Grey • 1200mm)", price: 6899, mrp: 12300, colorHex: "#6b7280" },
+      { label: "Umber Brown", skuName: "Atomberg Aris Contour Smart Ceiling Fan (Umber Brown • 1200mm)", price: 6899, mrp: 12300, colorHex: "#5c4033" },
+      { label: "Midnight Black", skuName: "Atomberg Aris Contour Smart Ceiling Fan (Midnight Black • 1200mm)", price: 6899, mrp: 12300, colorHex: "#1d1d1f" },
+      { label: "Smoke Wood", skuName: "Atomberg Aris Contour Smart Ceiling Fan (Smoke Wood • 1200mm)", price: 6899, mrp: 12300, colorHex: "#8b6f4e" }
     ],
     specs: [
-      "Power Consumption: 28W (5-Star BEE)",
-      "Air Delivery: 235 CMM @ 350 RPM",
-      "RF Point-Anywhere Remote + Boost Mode",
-      "Warranty: 3 + 2 Years On-Site"
+      "Sweep Sizes: 1200mm / 900mm",
+      "Motor: Energy-Efficient BLDC Smart IoT",
+      "Control: RF Remote, Atomberg App & Voice",
+      "EMI Option: From ₹575/month"
+    ]
+  },
+  {
+    id: "atomberg-aris-gladius",
+    name: "Atomberg Aris Gladius Smart Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "Smart IoT • 41% OFF",
+    tagline: "1200mm / 900mm • Sleek architectural smart BLDC ceiling fan.",
+    description:
+      "Atomberg Aris Gladius Smart BLDC fan featuring sculpted aerodynamic blades, quiet performance, and smart home integration.",
+    image: "images/atomberg/aris-gladius.png",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Sand Grey", skuName: "Atomberg Aris Gladius Smart Ceiling Fan (Sand Grey • 1200mm)", price: 7199, mrp: 12300, colorHex: "#9ca3af" },
+      { label: "Pearl White", skuName: "Atomberg Aris Gladius Smart Ceiling Fan (Pearl White • 1200mm)", price: 7199, mrp: 12300, colorHex: "#f3f4f6" }
+    ],
+    specs: [
+      "Sweep Sizes: 1200mm / 900mm",
+      "Series: Aris Gladius Smart BLDC",
+      "Control: Remote + Smart App Enabled",
+      "Rating: 4.15★ (2.4K+ Reviews)"
+    ]
+  },
+  {
+    id: "atomberg-renesa-elite",
+    name: "Atomberg Renesa Elite Smart Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "Smart IoT • 42% OFF",
+    tagline: "600mm–1400mm • Signature LED ring with smart IoT & BLDC motor.",
+    description:
+      "Atomberg Renesa Elite Smart BLDC fan available across 600mm, 900mm, 1200mm, and 1400mm sweeps with signature ambient LED indicator ring.",
+    image: "images/atomberg/renesa-elite.jpg",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Pearl White", skuName: "Atomberg Renesa Elite Smart Ceiling Fan (Pearl White • 1200mm)", price: 5099, mrp: 8800, colorHex: "#f5f5f7" },
+      { label: "Sand Grey", skuName: "Atomberg Renesa Elite Smart Ceiling Fan (Sand Grey • 1200mm)", price: 5099, mrp: 8800, colorHex: "#9ca3af" },
+      { label: "Golden Oakwood", skuName: "Atomberg Renesa Elite Smart Ceiling Fan (Golden Oakwood • 1200mm)", price: 5099, mrp: 8800, colorHex: "#b4834c" },
+      { label: "Regal Indigo", skuName: "Atomberg Renesa Elite Smart Ceiling Fan (Regal Indigo • 1200mm)", price: 5099, mrp: 8800, colorHex: "#1e3a8a" },
+      { label: "Rose Gold", skuName: "Atomberg Renesa Elite Smart Ceiling Fan (Rose Gold • 1200mm)", price: 5099, mrp: 8800, colorHex: "#c9968b" }
+    ],
+    specs: [
+      "Sweep Sizes: 600mm / 900mm / 1200mm / 1400mm",
+      "Series: Renesa Elite Smart BLDC",
+      "Control: Remote + Smart App & Voice",
+      "Rating: 4.2★ (7.9K+ Reviews)"
+    ]
+  },
+  {
+    id: "atomberg-renesa-halo",
+    name: "Atomberg Renesa Halo Ceiling Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "Bestseller • 44% OFF",
+    tagline: "600mm–1400mm • Iconic LED halo with 9 contemporary finishes.",
+    description:
+      "One of India's most loved BLDC ceiling fans with illuminated LED halo, sleep/timer modes, and high air delivery across 600mm to 1400mm.",
+    image: "images/atomberg/renesa-halo.jpg",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Midnight Black", skuName: "Atomberg Renesa Halo Ceiling Fan (Midnight Black • 1200mm)", price: 4199, mrp: 7500, colorHex: "#1d1d1f" },
+      { label: "Misty Teal", skuName: "Atomberg Renesa Halo Ceiling Fan (Misty Teal • 1200mm)", price: 4199, mrp: 7500, colorHex: "#2c7a7b" },
+      { label: "Blaze Brown", skuName: "Atomberg Renesa Halo Ceiling Fan (Blaze Brown • 1200mm)", price: 4199, mrp: 7500, colorHex: "#6f4e37" },
+      { label: "Seasand Ivory", skuName: "Atomberg Renesa Halo Ceiling Fan (Gloss Seasand Ivory • 1200mm)", price: 4199, mrp: 7500, colorHex: "#ece5d8" },
+      { label: "Aegean Blue", skuName: "Atomberg Renesa Halo Ceiling Fan (Aegean Blue • 1200mm)", price: 4199, mrp: 7500, colorHex: "#2563eb" },
+      { label: "Pebble Grey", skuName: "Atomberg Renesa Halo Ceiling Fan (Pebble Grey • 1200mm)", price: 4199, mrp: 7500, colorHex: "#6b7280" },
+      { label: "White & Gold", skuName: "Atomberg Renesa Halo Ceiling Fan (White & Champagne Gold • 1200mm)", price: 4199, mrp: 7500, colorHex: "#f3e8d2" },
+      { label: "Spring Green", skuName: "Atomberg Renesa Halo Ceiling Fan (Spring Green • 1200mm)", price: 4199, mrp: 7500, colorHex: "#2e8b57" },
+      { label: "Copper Haze", skuName: "Atomberg Renesa Halo Ceiling Fan (Copper Haze • 1200mm)", price: 4199, mrp: 7500, colorHex: "#b87333" }
+    ],
+    specs: [
+      "Sweep Sizes: 600mm / 900mm / 1200mm / 1400mm",
+      "Motor: 5-Star BLDC + RF Remote",
+      "Modes: Boost, Sleep & Timer",
+      "Rating: 4.15★ (26.6K+ Reviews)"
+    ]
+  },
+  {
+    id: "atomberg-studio-ventra",
+    name: "Atomberg Studio Ventra Ceiling Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "1250mm • 43% OFF",
+    tagline: "1250mm wide sweep • Minimalist studio silhouette with BLDC tech.",
+    description:
+      "Atomberg Studio Ventra 1250mm BLDC ceiling fan designed for spacious living rooms with smooth silent rotation and remote operation.",
+    image: "images/atomberg/studio-ventra.png",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Creme Brulee", skuName: "Atomberg Studio Ventra Ceiling Fan (Creme Brulee • 1250mm)", price: 4599, mrp: 8100, colorHex: "#dfd3c3" },
+      { label: "Urban Chrome", skuName: "Atomberg Studio Ventra Ceiling Fan (Urban Chrome • 1250mm)", price: 4599, mrp: 8100, colorHex: "#71717a" },
+      { label: "Snow White", skuName: "Atomberg Studio Ventra Ceiling Fan (Snow White • 1250mm)", price: 4599, mrp: 8100, colorHex: "#f8fafc" },
+      { label: "Blaze Brown", skuName: "Atomberg Studio Ventra Ceiling Fan (Blaze Brown • 1250mm)", price: 4599, mrp: 8100, colorHex: "#5c4033" }
+    ],
+    specs: [
+      "Sweep Size: 1250mm Wide Coverage",
+      "Motor: High-Torque BLDC",
+      "Control: Remote Included",
+      "Rating: 4.2★ (11.8K+ Reviews)"
+    ]
+  },
+  {
+    id: "atomberg-renesa-prime",
+    name: "Atomberg Renesa Prime Remote Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "Top Rated • 38% OFF",
+    tagline: "600mm–1400mm • 75K+ verified reviews. Remote & Regulator options.",
+    description:
+      "Atomberg Renesa Prime BLDC ceiling fan with metallic glossy finish, super-efficient 28W motor, and wide sweep options from 600mm to 1400mm.",
+    image: "images/atomberg/renesa-prime.jpg",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Gloss Black", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Gloss Black • 1200mm)", price: 3849, mrp: 6250, colorHex: "#18181b" },
+      { label: "Gloss White", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Gloss White • 1200mm)", price: 3849, mrp: 6250, colorHex: "#f5f5f7" },
+      { label: "Pebble Grey", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Pebble Grey • 1200mm)", price: 3849, mrp: 6250, colorHex: "#6b7280" },
+      { label: "Honey Maplewood", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Honey Maplewood • 1200mm)", price: 3849, mrp: 6250, colorHex: "#b4834c" },
+      { label: "Seasand Ivory", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Gloss Seasand Ivory • 1200mm)", price: 3849, mrp: 6250, colorHex: "#ece5d8" },
+      { label: "Dark Walnut", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Dark Walnut • 1200mm)", price: 3849, mrp: 6250, colorHex: "#4a3228" },
+      { label: "Gloss Brown", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Gloss Brown • 1200mm)", price: 3849, mrp: 6250, colorHex: "#6f4e37" },
+      { label: "Misty Teal", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Misty Teal • 1200mm)", price: 3849, mrp: 6250, colorHex: "#2c7a7b" }
+    ],
+    specs: [
+      "Sweep Sizes: 600mm / 900mm / 1200mm / 1400mm",
+      "Options: Remote or Regulator Compatible",
+      "Runs 3x Longer on Inverter Power",
+      "Rating: 4.1★ (75.5K+ Reviews)"
+    ]
+  },
+  {
+    id: "atomberg-erica-nuvo",
+    name: "Atomberg Erica Nuvo Ceiling Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "44% OFF",
+    tagline: "1200mm • Refined matte pastel & earth tones with remote control.",
+    description:
+      "Atomberg Erica Nuvo 1200mm BLDC ceiling fan combining modern muted colors, quiet operation, and reliable remote speed control.",
+    image: "images/atomberg/erica-nuvo.jpg",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Umber Brown", skuName: "Atomberg Erica Nuvo Ceiling Fan (Umber Brown • 1200mm)", price: 4449, mrp: 8000, colorHex: "#5c4033" },
+      { label: "Lotus Pink", skuName: "Atomberg Erica Nuvo Ceiling Fan (Lotus Pink • 1200mm)", price: 4449, mrp: 8000, colorHex: "#db7093" },
+      { label: "Aegean Blue", skuName: "Atomberg Erica Nuvo Ceiling Fan (Aegean Blue • 1200mm)", price: 4449, mrp: 8000, colorHex: "#2563eb" },
+      { label: "Snow White", skuName: "Atomberg Erica Nuvo Ceiling Fan (Snow White • 1200mm)", price: 4449, mrp: 8000, colorHex: "#f8fafc" }
+    ],
+    specs: [
+      "Sweep Size: 1200mm",
+      "Control: Remote Included",
+      "Motor: 5-Star Energy Saving BLDC",
+      "Rating: 4.2★ (4.6K+ Reviews)"
+    ]
+  },
+  {
+    id: "atomberg-studio-nexus",
+    name: "Atomberg Studio Nexus Smart Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "Smart IoT • 43% OFF",
+    tagline: "1200mm / 900mm • Ultra-clean concealed hub with IoT control.",
+    description:
+      "Atomberg Studio Nexus Smart BLDC fan featuring minimalist studio styling, smart app connectivity, and whisper-quiet operation.",
+    image: "images/atomberg/studio-nexus.png",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Pearl White", skuName: "Atomberg Studio Nexus Smart Ceiling Fan (Pearl White • 1200mm)", price: 4999, mrp: 8800, colorHex: "#f5f5f7" },
+      { label: "Dark Walnut", skuName: "Atomberg Studio Nexus Smart Ceiling Fan (Dark Walnut • 1200mm)", price: 4999, mrp: 8800, colorHex: "#4a3228" },
+      { label: "Rose Gold", skuName: "Atomberg Studio Nexus Smart Ceiling Fan (Rose Gold • 1200mm)", price: 4999, mrp: 8800, colorHex: "#c9968b" },
+      { label: "Ritz Blue", skuName: "Atomberg Studio Nexus Smart Ceiling Fan (Ritz Blue • 1200mm)", price: 4999, mrp: 8800, colorHex: "#1d4ed8" }
+    ],
+    specs: [
+      "Sweep Sizes: 1200mm / 900mm",
+      "Series: Studio Nexus Smart IoT",
+      "Control: App, Voice & RF Remote",
+      "Rating: 4.35★ (23.9K+ Reviews)"
+    ]
+  },
+  {
+    id: "atomberg-erica-signature",
+    name: "Atomberg Erica Signature Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "1230mm • 44% OFF",
+    tagline: "1230mm sweep • Sleek curved blades for balanced room airflow.",
+    description:
+      "Atomberg Erica Signature 1230mm BLDC ceiling fan delivering high air coverage with energy savings up to 65%.",
+    image: "images/atomberg/erica-signature.png",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Midnight Black", skuName: "Atomberg Erica Signature Ceiling Fan (Midnight Black • 1230mm)", price: 3749, mrp: 6800, colorHex: "#1d1d1f" },
+      { label: "Snow White", skuName: "Atomberg Erica Signature Ceiling Fan (Snow White • 1230mm)", price: 3749, mrp: 6800, colorHex: "#f8fafc" },
+      { label: "Blaze Brown", skuName: "Atomberg Erica Signature Ceiling Fan (Blaze Brown • 1230mm)", price: 3749, mrp: 6800, colorHex: "#5c4033" },
+      { label: "Seasand Ivory", skuName: "Atomberg Erica Signature Ceiling Fan (Seasand Ivory • 1230mm)", price: 3749, mrp: 6800, colorHex: "#ece5d8" }
+    ],
+    specs: [
+      "Sweep Size: 1230mm",
+      "Motor: 5-Star BLDC Motor",
+      "Low Noise & Inverter Friendly",
+      "Rating: 4.2★ (1.2K+ Reviews)"
+    ]
+  },
+  {
+    id: "atomberg-razon",
+    name: "Atomberg Razon Ceiling Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "44% OFF",
+    tagline: "1200mm • Crisp geometric hub in 6 modern designer shades.",
+    description:
+      "Atomberg Razon 1200mm BLDC ceiling fan engineered for strong air thrust, uniform room cooling, and sleek contemporary interiors.",
+    image: "images/atomberg/razon.png",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Gloss White", skuName: "Atomberg Razon Ceiling Fan (Gloss White • 1200mm)", price: 4049, mrp: 7300, colorHex: "#f5f5f7" },
+      { label: "Midnight Black", skuName: "Atomberg Razon Ceiling Fan (Midnight Black • 1200mm)", price: 4049, mrp: 7300, colorHex: "#1d1d1f" },
+      { label: "Misty Teal", skuName: "Atomberg Razon Ceiling Fan (Misty Teal • 1200mm)", price: 4049, mrp: 7300, colorHex: "#2c7a7b" },
+      { label: "Sangria Brown", skuName: "Atomberg Razon Ceiling Fan (Sangria Brown • 1200mm)", price: 4049, mrp: 7300, colorHex: "#5b2c2a" },
+      { label: "Urban Chrome", skuName: "Atomberg Razon Ceiling Fan (Urban Chrome • 1200mm)", price: 4049, mrp: 7300, colorHex: "#71717a" },
+      { label: "Creme Brulee", skuName: "Atomberg Razon Ceiling Fan (Creme Brulee • 1200mm)", price: 4049, mrp: 7300, colorHex: "#dfd3c3" }
+    ],
+    specs: [
+      "Sweep Size: 1200mm",
+      "Motor: Energy-Efficient BLDC",
+      "6 Contemporary Colour Options",
+      "Rating: 4.2★ (12.3K+ Reviews)"
+    ]
+  },
+  {
+    id: "atomberg-renesa-epoque",
+    name: "Atomberg Renesa Epoque Remote Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "42% OFF",
+    tagline: "1200mm • Classic Renesa efficiency with point-anywhere remote.",
+    description:
+      "Atomberg Renesa Epoque 1200mm BLDC ceiling fan with RF remote control, sleep timer, and ultra-low power consumption.",
+    image: "images/atomberg/renesa-epoque.png",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Gloss Black", skuName: "Atomberg Renesa Epoque Remote Ceiling Fan (Gloss Black • 1200mm)", price: 3499, mrp: 6100, colorHex: "#18181b" },
+      { label: "Gloss White", skuName: "Atomberg Renesa Epoque Remote Ceiling Fan (Gloss White • 1200mm)", price: 3499, mrp: 6100, colorHex: "#f5f5f7" },
+      { label: "Pebble Grey", skuName: "Atomberg Renesa Epoque Remote Ceiling Fan (Pebble Grey • 1200mm)", price: 3499, mrp: 6100, colorHex: "#6b7280" },
+      { label: "Sangria Brown", skuName: "Atomberg Renesa Epoque Remote Ceiling Fan (Sangria Brown • 1200mm)", price: 3499, mrp: 6100, colorHex: "#5b2c2a" },
+      { label: "Gloss Earth Brown", skuName: "Atomberg Renesa Epoque Remote Ceiling Fan (Gloss Earth Brown • 1200mm)", price: 3499, mrp: 6100, colorHex: "#6f4e37" },
+      { label: "Seasand Ivory", skuName: "Atomberg Renesa Epoque Remote Ceiling Fan (Seasand Ivory • 1200mm)", price: 3499, mrp: 6100, colorHex: "#ece5d8" }
+    ],
+    specs: [
+      "Sweep Size: 1200mm",
+      "Control: RF Remote with Boost & Sleep",
+      "Motor: 5-Star BLDC",
+      "Rating: 4.25★ (12K+ Reviews)"
+    ]
+  },
+  {
+    id: "atomberg-renesa-enzel",
+    name: "Atomberg Renesa Enzel Ceiling Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "41% OFF",
+    tagline: "600mm–1400mm • Dual-tone finish in 8 popular interior shades.",
+    description:
+      "Atomberg Renesa Enzel BLDC ceiling fan offering wide sweep sizes (600mm to 1400mm) and refined metallic accents.",
+    image: "images/atomberg/renesa-enzel.jpg",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Gloss Black", skuName: "Atomberg Renesa Enzel Ceiling Fan (Gloss Black • 1200mm)", price: 3849, mrp: 6600, colorHex: "#18181b" },
+      { label: "Gloss White", skuName: "Atomberg Renesa Enzel Ceiling Fan (Gloss White • 1200mm)", price: 3849, mrp: 6600, colorHex: "#f5f5f7" },
+      { label: "Pebble Grey", skuName: "Atomberg Renesa Enzel Ceiling Fan (Pebble Grey • 1200mm)", price: 3849, mrp: 6600, colorHex: "#6b7280" },
+      { label: "Honey Maplewood", skuName: "Atomberg Renesa Enzel Ceiling Fan (Honey Maplewood • 1200mm)", price: 3849, mrp: 6600, colorHex: "#b4834c" },
+      { label: "Gloss Brown", skuName: "Atomberg Renesa Enzel Ceiling Fan (Gloss Brown • 1200mm)", price: 3849, mrp: 6600, colorHex: "#6f4e37" },
+      { label: "Seasand Ivory", skuName: "Atomberg Renesa Enzel Ceiling Fan (Gloss Seasand Ivory • 1200mm)", price: 3849, mrp: 6600, colorHex: "#ece5d8" },
+      { label: "Dark Walnut", skuName: "Atomberg Renesa Enzel Ceiling Fan (Dark Walnut • 1200mm)", price: 3849, mrp: 6600, colorHex: "#4a3228" },
+      { label: "Misty Teal", skuName: "Atomberg Renesa Enzel Ceiling Fan (Misty Teal • 1200mm)", price: 3849, mrp: 6600, colorHex: "#2c7a7b" }
+    ],
+    specs: [
+      "Sweep Sizes: 600mm / 900mm / 1200mm / 1400mm",
+      "Motor: 5-Star BLDC Motor",
+      "8 Designer Colour Finishes",
+      "Rating: 4.2★ (48.2K+ Reviews)"
+    ]
+  },
+  {
+    id: "atomberg-ikano-stylique",
+    name: "Atomberg Ikano Stylique Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "41% OFF",
+    tagline: "1200mm • Clean modern styling with silent BLDC performance.",
+    description:
+      "Atomberg Ikano Stylique 1200mm BLDC ceiling fan designed for everyday comfort, low power draw, and sleek home aesthetics.",
+    image: "images/atomberg/ikano-stylique.jpg",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Gloss Black", skuName: "Atomberg Ikano Stylique Ceiling Fan (Gloss Black • 1200mm)", price: 3449, mrp: 5900, colorHex: "#18181b" },
+      { label: "Gloss White", skuName: "Atomberg Ikano Stylique Ceiling Fan (Gloss White • 1200mm)", price: 3449, mrp: 5900, colorHex: "#f5f5f7" },
+      { label: "Pebble Grey", skuName: "Atomberg Ikano Stylique Ceiling Fan (Pebble Grey • 1200mm)", price: 3449, mrp: 5900, colorHex: "#6b7280" },
+      { label: "Seasand Ivory", skuName: "Atomberg Ikano Stylique Ceiling Fan (Seasand Ivory • 1200mm)", price: 3449, mrp: 5900, colorHex: "#ece5d8" }
+    ],
+    specs: [
+      "Sweep Size: 1200mm",
+      "Motor: 5-Star Energy Saving BLDC",
+      "4 Clean Gloss Finishes",
+      "Warranty: Atomberg Standard"
+    ]
+  },
+  {
+    id: "atomberg-ikano",
+    name: "Atomberg Ikano Ceiling Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "41% OFF",
+    tagline: "1200mm / 900mm • Remote-controlled BLDC airflow value pick.",
+    description:
+      "Atomberg Ikano BLDC ceiling fan with RF remote control, high air delivery, and reliable inverter performance.",
+    image: "images/atomberg/ikano.jpg",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Gloss Black", skuName: "Atomberg Ikano Ceiling Fan (Gloss Black • 1200mm)", price: 3249, mrp: 5600, colorHex: "#18181b" },
+      { label: "Gloss White", skuName: "Atomberg Ikano Ceiling Fan (Gloss White • 1200mm)", price: 3249, mrp: 5600, colorHex: "#f5f5f7" },
+      { label: "Gloss Ivory", skuName: "Atomberg Ikano Ceiling Fan (Gloss Ivory • 1200mm)", price: 3249, mrp: 5600, colorHex: "#ece5d8" },
+      { label: "Pebble Grey", skuName: "Atomberg Ikano Ceiling Fan (Pebble Grey • 1200mm)", price: 3249, mrp: 5600, colorHex: "#6b7280" }
+    ],
+    specs: [
+      "Sweep Sizes: 1200mm / 900mm",
+      "Control: RF Remote Included",
+      "Motor: 5-Star BLDC",
+      "Rating: 4.15★ (5.3K+ Reviews)"
+    ]
+  },
+  {
+    id: "atomberg-efficio-alpha",
+    name: "Atomberg Efficio Alpha Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "Value • 49% OFF",
+    tagline: "1200mm • High-efficiency 5-star BLDC with 50K+ reviews.",
+    description:
+      "Atomberg Efficio Alpha 1200mm BLDC ceiling fan with RF remote, dust-resistant gloss finish, and unbeatable energy savings.",
+    image: "images/atomberg/efficio-alpha.jpg",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Gloss Black", skuName: "Atomberg Efficio Alpha Ceiling Fan (Gloss Black • 1200mm)", price: 2849, mrp: 5600, colorHex: "#18181b" },
+      { label: "Gloss Brown", skuName: "Atomberg Efficio Alpha Ceiling Fan (Gloss Brown • 1200mm)", price: 2849, mrp: 5600, colorHex: "#6f4e37" },
+      { label: "Gloss White", skuName: "Atomberg Efficio Alpha Ceiling Fan (Gloss White • 1200mm)", price: 2849, mrp: 5600, colorHex: "#f5f5f7" },
+      { label: "Pebble Grey", skuName: "Atomberg Efficio Alpha Ceiling Fan (Pebble Grey • 1200mm)", price: 2849, mrp: 5600, colorHex: "#6b7280" },
+      { label: "Seasand Ivory", skuName: "Atomberg Efficio Alpha Ceiling Fan (Seasand Ivory • 1200mm)", price: 2849, mrp: 5600, colorHex: "#ece5d8" }
+    ],
+    specs: [
+      "Sweep Size: 1200mm",
+      "Motor: 5-Star BLDC + Remote",
+      "49% Off MRP",
+      "Rating: 4.25★ (50.4K+ Reviews)"
+    ]
+  },
+  {
+    id: "atomberg-ameza",
+    name: "Atomberg Ameza Ceiling Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "51% OFF • From ₹2,699",
+    tagline: "1200mm • Most affordable Atomberg BLDC remote fan. 61K+ reviews.",
+    description:
+      "Atomberg Ameza 1200mm BLDC ceiling fan delivering massive 65% electricity bill savings with RF remote control at an entry-level price.",
+    image: "images/atomberg/ameza.jpg",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Black", skuName: "Atomberg Ameza Ceiling Fan (Black • 1200mm)", price: 2699, mrp: 5600, colorHex: "#18181b" },
+      { label: "White", skuName: "Atomberg Ameza Ceiling Fan (White • 1200mm)", price: 2699, mrp: 5600, colorHex: "#f5f5f7" },
+      { label: "Gloss Brown", skuName: "Atomberg Ameza Ceiling Fan (Gloss Brown • 1200mm)", price: 2699, mrp: 5600, colorHex: "#6f4e37" },
+      { label: "Seasand Ivory", skuName: "Atomberg Ameza Ceiling Fan (Seasand Ivory • 1200mm)", price: 2699, mrp: 5600, colorHex: "#ece5d8" }
+    ],
+    specs: [
+      "Sweep Size: 1200mm",
+      "Motor: 5-Star BLDC + Remote",
+      "51% Off MRP",
+      "Rating: 4.25★ (61.7K+ Reviews)"
+    ]
+  },
+  {
+    id: "atomberg-renesa-prime-crest",
+    name: "Atomberg Renesa Prime Crest Regulator",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "Regulator • 43% OFF",
+    tagline: "600mm–1200mm • Works directly with standard wall step regulators.",
+    description:
+      "Atomberg Renesa Prime Crest Regulator BLDC fan built to operate seamlessly with existing wall-mounted step regulators without needing a remote.",
+    image: "images/atomberg/renesa-prime-crest.png",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Gloss Black", skuName: "Atomberg Renesa Prime Crest Regulator Fan (Gloss Black • 1200mm)", price: 3699, mrp: 6600, colorHex: "#18181b" },
+      { label: "Gloss White", skuName: "Atomberg Renesa Prime Crest Regulator Fan (Gloss White • 1200mm)", price: 3699, mrp: 6600, colorHex: "#f5f5f7" },
+      { label: "White & Black", skuName: "Atomberg Renesa Prime Crest Regulator Fan (Gloss White & Black • 1200mm)", price: 3699, mrp: 6600, colorHex: "#d4d4d8" },
+      { label: "Copper Haze", skuName: "Atomberg Renesa Prime Crest Regulator Fan (Copper Haze • 1200mm)", price: 3699, mrp: 6600, colorHex: "#b87333" },
+      { label: "Honey Maplewood", skuName: "Atomberg Renesa Prime Crest Regulator Fan (Honey Maplewood • 1200mm)", price: 3699, mrp: 6600, colorHex: "#b4834c" }
+    ],
+    specs: [
+      "Sweep Sizes: 1200mm / 900mm / 600mm",
+      "Operation: Direct Wall Regulator Compatible",
+      "Motor: Energy-Saving BLDC",
+      "43% Off MRP"
+    ]
+  },
+  {
+    id: "atomberg-emperion-magna",
+    name: "Atomberg Emperion Magna Smart Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "Luxury • 36% OFF",
+    tagline: "1280mm • Sculpted luxury wooden & metallic blades with Smart IoT.",
+    description:
+      "Ultra-premium Atomberg Emperion Magna 1280mm Smart BLDC ceiling fan crafted for luxury living rooms with seamless sculpted blades.",
+    image: "images/atomberg/emperion-magna.jpg",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Amber Light Teak", skuName: "Atomberg Emperion Magna Smart Ceiling Fan (Amber Light Teak • 1280mm)", price: 18999, mrp: 30000, colorHex: "#a16207" },
+      { label: "Lava Grey", skuName: "Atomberg Emperion Magna Smart Ceiling Fan (Lava Grey Metallic • 1280mm)", price: 18999, mrp: 30000, colorHex: "#52525b" },
+      { label: "Pearl White", skuName: "Atomberg Emperion Magna Smart Ceiling Fan (Pearl White Matte • 1280mm)", price: 18999, mrp: 30000, colorHex: "#f5f5f7" }
+    ],
+    specs: [
+      "Sweep Size: 1280mm Luxury Span",
+      "Finish: Real Wood & Metallic Craft",
+      "Control: Smart App, Voice & Remote",
+      "EMI Option: From ₹1,584/month"
+    ]
+  },
+  {
+    id: "atomberg-renesa-plus",
+    name: "Atomberg Renesa + Ceiling Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "On Order • 600mm",
+    tagline: "600mm compact sweep • Ideal for kitchens, balconies & study corners.",
+    description:
+      "Atomberg Renesa + 600mm compact BLDC ceiling fan with RF remote control. Enquire on WhatsApp for current Lohar Chawl stock availability.",
+    image: "images/atomberg/renesa-plus.jpg",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Earth Brown", skuName: "Atomberg Renesa + Ceiling Fan (Earth Brown • 600mm)", price: 4299, mrp: 6500, colorHex: "#6f4e37" },
+      { label: "Pearl White", skuName: "Atomberg Renesa + Ceiling Fan (Pearl White • 600mm)", price: 4299, mrp: 6500, colorHex: "#f5f5f7" }
+    ],
+    specs: [
+      "Sweep Size: 600mm Compact",
+      "Motor: 5-Star BLDC + Remote",
+      "Rating: 4.3★ (18.7K+ Reviews)",
+      "Status: Enquire Stock on WhatsApp"
+    ]
+  },
+  {
+    id: "atomberg-studio-plus",
+    name: "Atomberg Studio + Ceiling Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "On Order • 950mm",
+    tagline: "950mm medium sweep • Modern studio design for compact rooms.",
+    description:
+      "Atomberg Studio + 950mm BLDC ceiling fan with remote control. Enquire on WhatsApp for latest stock availability and shop rates.",
+    image: "images/atomberg/studio-plus.png",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Sand Grey", skuName: "Atomberg Studio + Ceiling Fan (Sand Grey • 950mm)", price: 5249, mrp: 8400, colorHex: "#9ca3af" },
+      { label: "Earth Brown", skuName: "Atomberg Studio + Ceiling Fan (Earth Brown • 950mm)", price: 5249, mrp: 8400, colorHex: "#6f4e37" },
+      { label: "Marble White", skuName: "Atomberg Studio + Ceiling Fan (Marble White • 950mm)", price: 5249, mrp: 8400, colorHex: "#f5f5f7" }
+    ],
+    specs: [
+      "Sweep Size: 950mm",
+      "Series: Studio + BLDC",
+      "Rating: 4.2★ (8.9K+ Reviews)",
+      "Status: Enquire Stock on WhatsApp"
+    ]
+  },
+  {
+    id: "atomberg-erica-meta",
+    name: "Atomberg Erica Meta Ceiling Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "On Order • 1230mm",
+    tagline: "1230mm sweep • Sleek metallic accents. Enquire stock on WhatsApp.",
+    description:
+      "Atomberg Erica Meta 1230mm BLDC ceiling fan with clean contemporary styling. Enquire on WhatsApp for current stock availability.",
+    image: "images/atomberg/erica-meta.jpg",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Seasand Ivory", skuName: "Atomberg Erica Meta Ceiling Fan (Gloss Seasand Ivory • 1230mm)", price: 3799, mrp: 5400, colorHex: "#ece5d8" },
+      { label: "Midnight Black", skuName: "Atomberg Erica Meta Ceiling Fan (Midnight Black • 1230mm)", price: 3799, mrp: 5400, colorHex: "#1d1d1f" },
+      { label: "Snow White", skuName: "Atomberg Erica Meta Ceiling Fan (Snow White • 1230mm)", price: 3799, mrp: 5400, colorHex: "#f8fafc" },
+      { label: "Blaze Brown", skuName: "Atomberg Erica Meta Ceiling Fan (Blaze Brown • 1230mm)", price: 3799, mrp: 5400, colorHex: "#5c4033" }
+    ],
+    specs: [
+      "Sweep Size: 1230mm",
+      "Motor: 5-Star BLDC",
+      "Rating: 4.1★",
+      "Status: Enquire Stock on WhatsApp"
+    ]
+  },
+  {
+    id: "atomberg-erica-viso",
+    name: "Atomberg Erica Viso Ceiling Fan",
+    brand: "Atomberg",
+    category: "Fans",
+    badge: "On Order • 1230mm",
+    tagline: "1230mm sweep • Everyday BLDC cooling. Enquire stock on WhatsApp.",
+    description:
+      "Atomberg Erica Viso 1230mm BLDC ceiling fan built for reliable low-wattage operation. Enquire on WhatsApp for stock availability.",
+    image: "images/atomberg/erica-viso.jpg",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "Gloss White", skuName: "Atomberg Erica Viso Ceiling Fan (Gloss White • 1230mm)", price: 3299, mrp: 5400, colorHex: "#f5f5f7" },
+      { label: "Midnight Black", skuName: "Atomberg Erica Viso Ceiling Fan (Midnight Black • 1230mm)", price: 3299, mrp: 5400, colorHex: "#1d1d1f" },
+      { label: "Blaze Brown", skuName: "Atomberg Erica Viso Ceiling Fan (Blaze Brown • 1230mm)", price: 3299, mrp: 5400, colorHex: "#5c4033" },
+      { label: "Seasand Ivory", skuName: "Atomberg Erica Viso Ceiling Fan (Seasand Ivory • 1230mm)", price: 3299, mrp: 5400, colorHex: "#ece5d8" }
+    ],
+    specs: [
+      "Sweep Size: 1230mm",
+      "Motor: 5-Star BLDC",
+      "38% Off MRP",
+      "Status: Enquire Stock on WhatsApp"
     ]
   },
   {
