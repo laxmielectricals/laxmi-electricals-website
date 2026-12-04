@@ -21,7 +21,7 @@ window.PRODUCTS = [
       { label: "Regent Grey", skuName: "Atomberg Aris Contour Smart Ceiling Fan (Regent Grey • 1200mm)", price: 6899, mrp: 12300, colorHex: "#6b7280", image: "images/atomberg/aris-contour-regent-grey.jpg" },
       { label: "Umber Brown", skuName: "Atomberg Aris Contour Smart Ceiling Fan (Umber Brown • 1200mm)", price: 6899, mrp: 12300, colorHex: "#5c4033", image: "images/atomberg/aris-contour-umber-brown.jpg" },
       { label: "Midnight Black", skuName: "Atomberg Aris Contour Smart Ceiling Fan (Midnight Black • 1200mm)", price: 6899, mrp: 12300, colorHex: "#1d1d1f", image: "images/atomberg/aris-contour-midnight-black.jpg" },
-      { label: "Smoke Wood", skuName: "Atomberg Aris Contour Smart Ceiling Fan (Smoke Wood • 1200mm)", price: 6899, mrp: 12300, colorHex: "#8b6f4e", image: "images/atomberg/aris-contour-smoke-wood.png" }
+      { label: "Smoke Wood", skuName: "Atomberg Aris Contour Smart Ceiling Fan (Smoke Wood • 1200mm)", price: 7899, mrp: 14000, colorHex: "#8b6f4e", image: "images/atomberg/aris-contour-smoke-wood.png" }
     ],
     specs: [
       "Sweep Sizes: 1200mm / 900mm",
@@ -67,10 +67,10 @@ window.PRODUCTS = [
     cardTheme: "light",
     variants: [
       { label: "Pearl White", skuName: "Atomberg Renesa Elite Smart Ceiling Fan (Pearl White • 1200mm)", price: 5099, mrp: 8800, colorHex: "#f5f5f7", image: "images/atomberg/renesa-elite.jpg" },
-      { label: "Sand Grey", skuName: "Atomberg Renesa Elite Smart Ceiling Fan (Sand Grey • 1200mm)", price: 5099, mrp: 8800, colorHex: "#9ca3af", image: "images/atomberg/renesa-elite-sand-grey.jpg" },
-      { label: "Golden Oakwood", skuName: "Atomberg Renesa Elite Smart Ceiling Fan (Golden Oakwood • 1200mm)", price: 5099, mrp: 8800, colorHex: "#b4834c", image: "images/atomberg/renesa-elite-golden-oakwood.jpg" },
-      { label: "Regal Indigo", skuName: "Atomberg Renesa Elite Smart Ceiling Fan (Regal Indigo • 1200mm)", price: 5099, mrp: 8800, colorHex: "#1e3a8a", image: "images/atomberg/renesa-elite-regal-indigo.png" },
-      { label: "Rose Gold", skuName: "Atomberg Renesa Elite Smart Ceiling Fan (Rose Gold • 1200mm)", price: 5099, mrp: 8800, colorHex: "#c9968b", image: "images/atomberg/renesa-elite-rose-gold.png" }
+      { label: "Sand Grey", skuName: "Atomberg Renesa Elite Smart Ceiling Fan (Sand Grey • 1200mm)", price: 4999, mrp: 8800, colorHex: "#9ca3af", image: "images/atomberg/renesa-elite-sand-grey.jpg" },
+      { label: "Golden Oakwood", skuName: "Atomberg Renesa Elite Smart Ceiling Fan (Golden Oakwood • 1200mm)", price: 5499, mrp: 9600, colorHex: "#b4834c", image: "images/atomberg/renesa-elite-golden-oakwood.jpg" },
+      { label: "Regal Indigo", skuName: "Atomberg Renesa Elite Smart Ceiling Fan (Regal Indigo • 1200mm)", price: 4999, mrp: 7500, colorHex: "#1e3a8a", image: "images/atomberg/renesa-elite-regal-indigo.png" },
+      { label: "Rose Gold", skuName: "Atomberg Renesa Elite Smart Ceiling Fan (Rose Gold • 1200mm)", price: 4999, mrp: 8800, colorHex: "#c9968b", image: "images/atomberg/renesa-elite-rose-gold.png" }
     ],
     specs: [
       "Sweep Sizes: 600mm / 900mm / 1200mm / 1400mm",
@@ -96,11 +96,11 @@ window.PRODUCTS = [
       { label: "Misty Teal", skuName: "Atomberg Renesa Halo Ceiling Fan (Misty Teal • 1200mm)", price: 4199, mrp: 7500, colorHex: "#2c7a7b", image: "images/atomberg/renesa-halo-misty-teal.jpg" },
       { label: "Blaze Brown", skuName: "Atomberg Renesa Halo Ceiling Fan (Blaze Brown • 1200mm)", price: 4199, mrp: 7500, colorHex: "#6f4e37", image: "images/atomberg/renesa-halo-blaze-brown.jpg" },
       { label: "Seasand Ivory", skuName: "Atomberg Renesa Halo Ceiling Fan (Gloss Seasand Ivory • 1200mm)", price: 4199, mrp: 7500, colorHex: "#ece5d8", image: "images/atomberg/renesa-halo-seasand-ivory.jpg" },
-      { label: "Aegean Blue", skuName: "Atomberg Renesa Halo Ceiling Fan (Aegean Blue • 1200mm)", price: 4199, mrp: 7500, colorHex: "#2563eb", image: "images/atomberg/renesa-halo-aegean-blue.png" },
+      { label: "Aegean Blue", skuName: "Atomberg Renesa Halo Ceiling Fan (Aegean Blue • 1200mm)", price: 4199, mrp: 6500, colorHex: "#2563eb", image: "images/atomberg/renesa-halo-aegean-blue.png" },
       { label: "Pebble Grey", skuName: "Atomberg Renesa Halo Ceiling Fan (Pebble Grey • 1200mm)", price: 4199, mrp: 7500, colorHex: "#6b7280", image: "images/atomberg/renesa-halo-pebble-grey.jpg" },
       { label: "White & Gold", skuName: "Atomberg Renesa Halo Ceiling Fan (White & Champagne Gold • 1200mm)", price: 4199, mrp: 7500, colorHex: "#f3e8d2", image: "images/atomberg/renesa-halo-white-gold.jpg" },
       { label: "Spring Green", skuName: "Atomberg Renesa Halo Ceiling Fan (Spring Green • 1200mm)", price: 4199, mrp: 7500, colorHex: "#2e8b57", image: "images/atomberg/renesa-halo-spring-green.png" },
-      { label: "Copper Haze", skuName: "Atomberg Renesa Halo Ceiling Fan (Copper Haze • 1200mm)", price: 4199, mrp: 7500, colorHex: "#b87333", image: "images/atomberg/renesa-halo-copper-haze.png" }
+      { label: "Copper Haze", skuName: "Atomberg Renesa Halo Ceiling Fan (Copper Haze • 1200mm)", price: 4199, mrp: 6500, colorHex: "#b87333", image: "images/atomberg/renesa-halo-copper-haze.png" }
     ],
     specs: [
       "Sweep Sizes: 600mm / 900mm / 1200mm / 1400mm",
@@ -150,9 +150,9 @@ window.PRODUCTS = [
       { label: "Gloss Black", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Gloss Black • 1200mm)", price: 3849, mrp: 6250, colorHex: "#18181b", image: "images/atomberg/renesa-prime.jpg" },
       { label: "Gloss White", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Gloss White • 1200mm)", price: 3849, mrp: 6250, colorHex: "#f5f5f7", image: "images/atomberg/renesa-prime-gloss-white.jpg" },
       { label: "Pebble Grey", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Pebble Grey • 1200mm)", price: 3849, mrp: 6250, colorHex: "#6b7280", image: "images/atomberg/renesa-prime-pebble-grey.jpg" },
-      { label: "Honey Maplewood", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Honey Maplewood • 1200mm)", price: 3849, mrp: 6250, colorHex: "#b4834c", image: "images/atomberg/renesa-prime-honey-maplewood.jpg" },
+      { label: "Honey Maplewood", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Honey Maplewood • 1200mm)", price: 4349, mrp: 7140, colorHex: "#b4834c", image: "images/atomberg/renesa-prime-honey-maplewood.jpg" },
       { label: "Seasand Ivory", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Gloss Seasand Ivory • 1200mm)", price: 3849, mrp: 6250, colorHex: "#ece5d8", image: "images/atomberg/renesa-prime-seasand-ivory.jpg" },
-      { label: "Dark Walnut", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Dark Walnut • 1200mm)", price: 3849, mrp: 6250, colorHex: "#4a3228", image: "images/atomberg/renesa-prime-dark-walnut.jpg" },
+      { label: "Dark Walnut", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Dark Walnut • 1200mm)", price: 4349, mrp: 7140, colorHex: "#4a3228", image: "images/atomberg/renesa-prime-dark-walnut.jpg" },
       { label: "Gloss Brown", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Gloss Brown • 1200mm)", price: 3849, mrp: 6250, colorHex: "#6f4e37", image: "images/atomberg/renesa-prime-gloss-brown.jpg" },
       { label: "Misty Teal", skuName: "Atomberg Renesa Prime Remote Ceiling Fan (Misty Teal • 1200mm)", price: 3849, mrp: 6250, colorHex: "#2c7a7b", image: "images/atomberg/renesa-prime-misty-teal.jpg" }
     ],
@@ -177,9 +177,9 @@ window.PRODUCTS = [
     cardTheme: "light",
     variants: [
       { label: "Umber Brown", skuName: "Atomberg Erica Nuvo Ceiling Fan (Umber Brown • 1200mm)", price: 4449, mrp: 8000, colorHex: "#5c4033", image: "images/atomberg/erica-nuvo.jpg" },
-      { label: "Lotus Pink", skuName: "Atomberg Erica Nuvo Ceiling Fan (Lotus Pink • 1200mm)", price: 4449, mrp: 8000, colorHex: "#db7093", image: "images/atomberg/erica-nuvo-lotus-pink.jpg" },
+      { label: "Lotus Pink", skuName: "Atomberg Erica Nuvo Ceiling Fan (Lotus Pink • 1200mm)", price: 4449, mrp: 7600, colorHex: "#db7093", image: "images/atomberg/erica-nuvo-lotus-pink.jpg" },
       { label: "Aegean Blue", skuName: "Atomberg Erica Nuvo Ceiling Fan (Aegean Blue • 1200mm)", price: 4449, mrp: 8000, colorHex: "#2563eb", image: "images/atomberg/erica-nuvo-aegean-blue.jpg" },
-      { label: "Snow White", skuName: "Atomberg Erica Nuvo Ceiling Fan (Snow White • 1200mm)", price: 4449, mrp: 8000, colorHex: "#f8fafc", image: "images/atomberg/erica-nuvo-snow-white.jpg" }
+      { label: "Snow White", skuName: "Atomberg Erica Nuvo Ceiling Fan (Snow White • 1200mm)", price: 4449, mrp: 7600, colorHex: "#f8fafc", image: "images/atomberg/erica-nuvo-snow-white.jpg" }
     ],
     specs: [
       "Sweep Size: 1200mm",
@@ -202,9 +202,9 @@ window.PRODUCTS = [
     cardTheme: "light",
     variants: [
       { label: "Pearl White", skuName: "Atomberg Studio Nexus Smart Ceiling Fan (Pearl White • 1200mm)", price: 4999, mrp: 8800, colorHex: "#f5f5f7", image: "images/atomberg/studio-nexus.png" },
-      { label: "Dark Walnut", skuName: "Atomberg Studio Nexus Smart Ceiling Fan (Dark Walnut • 1200mm)", price: 4999, mrp: 8800, colorHex: "#4a3228", image: "images/atomberg/studio-nexus-dark-walnut.png" },
+      { label: "Dark Walnut", skuName: "Atomberg Studio Nexus Smart Ceiling Fan (Dark Walnut • 1200mm)", price: 5499, mrp: 9600, colorHex: "#4a3228", image: "images/atomberg/studio-nexus-dark-walnut.png" },
       { label: "Rose Gold", skuName: "Atomberg Studio Nexus Smart Ceiling Fan (Rose Gold • 1200mm)", price: 4999, mrp: 8800, colorHex: "#c9968b", image: "images/atomberg/studio-nexus-rose-gold.png" },
-      { label: "Ritz Blue", skuName: "Atomberg Studio Nexus Smart Ceiling Fan (Ritz Blue • 1200mm)", price: 4999, mrp: 8800, colorHex: "#1d4ed8", image: "images/atomberg/studio-nexus-ritz-blue.png" }
+      { label: "Ritz Blue", skuName: "Atomberg Studio Nexus Smart Ceiling Fan (Ritz Blue • 1200mm)", price: 4999, mrp: 7500, colorHex: "#1d4ed8", image: "images/atomberg/studio-nexus-ritz-blue.png" }
     ],
     specs: [
       "Sweep Sizes: 1200mm / 900mm",
@@ -280,10 +280,10 @@ window.PRODUCTS = [
     variants: [
       { label: "Gloss Black", skuName: "Atomberg Renesa Epoque Remote Ceiling Fan (Gloss Black • 1200mm)", price: 3499, mrp: 6100, colorHex: "#18181b", image: "images/atomberg/renesa-epoque.png" },
       { label: "Gloss White", skuName: "Atomberg Renesa Epoque Remote Ceiling Fan (Gloss White • 1200mm)", price: 3499, mrp: 6100, colorHex: "#f5f5f7", image: "images/atomberg/renesa-epoque-gloss-white.png" },
-      { label: "Pebble Grey", skuName: "Atomberg Renesa Epoque Remote Ceiling Fan (Pebble Grey • 1200mm)", price: 3499, mrp: 6100, colorHex: "#6b7280", image: "images/atomberg/renesa-epoque-pebble-grey.png" },
-      { label: "Sangria Brown", skuName: "Atomberg Renesa Epoque Remote Ceiling Fan (Sangria Brown • 1200mm)", price: 3499, mrp: 6100, colorHex: "#5b2c2a", image: "images/atomberg/renesa-epoque-sangria-brown.png" },
+      { label: "Pebble Grey", skuName: "Atomberg Renesa Epoque Remote Ceiling Fan (Pebble Grey • 1200mm)", price: 3599, mrp: 5900, colorHex: "#6b7280", image: "images/atomberg/renesa-epoque-pebble-grey.png" },
+      { label: "Sangria Brown", skuName: "Atomberg Renesa Epoque Remote Ceiling Fan (Sangria Brown • 1200mm)", price: 3599, mrp: 5900, colorHex: "#5b2c2a", image: "images/atomberg/renesa-epoque-sangria-brown.png" },
       { label: "Gloss Earth Brown", skuName: "Atomberg Renesa Epoque Remote Ceiling Fan (Gloss Earth Brown • 1200mm)", price: 3499, mrp: 6100, colorHex: "#6f4e37", image: "images/atomberg/renesa-epoque-earth-brown.png" },
-      { label: "Seasand Ivory", skuName: "Atomberg Renesa Epoque Remote Ceiling Fan (Seasand Ivory • 1200mm)", price: 3499, mrp: 6100, colorHex: "#ece5d8", image: "images/atomberg/renesa-epoque-seasand-ivory.png" }
+      { label: "Seasand Ivory", skuName: "Atomberg Renesa Epoque Remote Ceiling Fan (Seasand Ivory • 1200mm)", price: 3599, mrp: 6100, colorHex: "#ece5d8", image: "images/atomberg/renesa-epoque-seasand-ivory.png" }
     ],
     specs: [
       "Sweep Size: 1200mm",
@@ -308,10 +308,10 @@ window.PRODUCTS = [
       { label: "Gloss Black", skuName: "Atomberg Renesa Enzel Ceiling Fan (Gloss Black • 1200mm)", price: 3849, mrp: 6600, colorHex: "#18181b", image: "images/atomberg/renesa-enzel.jpg" },
       { label: "Gloss White", skuName: "Atomberg Renesa Enzel Ceiling Fan (Gloss White • 1200mm)", price: 3849, mrp: 6600, colorHex: "#f5f5f7", image: "images/atomberg/renesa-enzel-gloss-white.jpg" },
       { label: "Pebble Grey", skuName: "Atomberg Renesa Enzel Ceiling Fan (Pebble Grey • 1200mm)", price: 3849, mrp: 6600, colorHex: "#6b7280", image: "images/atomberg/renesa-enzel-pebble-grey.jpg" },
-      { label: "Honey Maplewood", skuName: "Atomberg Renesa Enzel Ceiling Fan (Honey Maplewood • 1200mm)", price: 3849, mrp: 6600, colorHex: "#b4834c", image: "images/atomberg/renesa-enzel-honey-maplewood.jpg" },
+      { label: "Honey Maplewood", skuName: "Atomberg Renesa Enzel Ceiling Fan (Honey Maplewood • 1200mm)", price: 4349, mrp: 7500, colorHex: "#b4834c", image: "images/atomberg/renesa-enzel-honey-maplewood.jpg" },
       { label: "Gloss Brown", skuName: "Atomberg Renesa Enzel Ceiling Fan (Gloss Brown • 1200mm)", price: 3849, mrp: 6600, colorHex: "#6f4e37", image: "images/atomberg/renesa-enzel-gloss-brown.jpg" },
       { label: "Seasand Ivory", skuName: "Atomberg Renesa Enzel Ceiling Fan (Gloss Seasand Ivory • 1200mm)", price: 3849, mrp: 6600, colorHex: "#ece5d8", image: "images/atomberg/renesa-enzel-seasand-ivory.jpg" },
-      { label: "Dark Walnut", skuName: "Atomberg Renesa Enzel Ceiling Fan (Dark Walnut • 1200mm)", price: 3849, mrp: 6600, colorHex: "#4a3228", image: "images/atomberg/renesa-enzel-dark-walnut.jpg" },
+      { label: "Dark Walnut", skuName: "Atomberg Renesa Enzel Ceiling Fan (Dark Walnut • 1200mm)", price: 4349, mrp: 7500, colorHex: "#4a3228", image: "images/atomberg/renesa-enzel-dark-walnut.jpg" },
       { label: "Misty Teal", skuName: "Atomberg Renesa Enzel Ceiling Fan (Misty Teal • 1200mm)", price: 3849, mrp: 6600, colorHex: "#2c7a7b", image: "images/atomberg/renesa-enzel-misty-teal.jpg" }
     ],
     specs: [
@@ -439,7 +439,7 @@ window.PRODUCTS = [
       { label: "Gloss White", skuName: "Atomberg Renesa Prime Crest Regulator Fan (Gloss White • 1200mm)", price: 3699, mrp: 6600, colorHex: "#f5f5f7", image: "images/atomberg/renesa-prime-crest-gloss-white.png" },
       { label: "White & Black", skuName: "Atomberg Renesa Prime Crest Regulator Fan (Gloss White & Black • 1200mm)", price: 3699, mrp: 6600, colorHex: "#d4d4d8", image: "images/atomberg/renesa-prime-crest-white-black.png" },
       { label: "Copper Haze", skuName: "Atomberg Renesa Prime Crest Regulator Fan (Copper Haze • 1200mm)", price: 3699, mrp: 6600, colorHex: "#b87333", image: "images/atomberg/renesa-prime-crest-copper-haze.png" },
-      { label: "Honey Maplewood", skuName: "Atomberg Renesa Prime Crest Regulator Fan (Honey Maplewood • 1200mm)", price: 3699, mrp: 6600, colorHex: "#b4834c", image: "images/atomberg/renesa-prime-crest-honey-maplewood.png" }
+      { label: "Honey Maplewood", skuName: "Atomberg Renesa Prime Crest Regulator Fan (Honey Maplewood • 1200mm)", price: 4199, mrp: 7500, colorHex: "#b4834c", image: "images/atomberg/renesa-prime-crest-honey-maplewood.png" }
     ],
     specs: [
       "Sweep Sizes: 1200mm / 900mm / 600mm",
@@ -462,8 +462,8 @@ window.PRODUCTS = [
     cardTheme: "light",
     variants: [
       { label: "Amber Light Teak", skuName: "Atomberg Emperion Magna Smart Ceiling Fan (Amber Light Teak • 1280mm)", price: 18999, mrp: 30000, colorHex: "#a16207", image: "images/atomberg/emperion-magna.jpg" },
-      { label: "Lava Grey", skuName: "Atomberg Emperion Magna Smart Ceiling Fan (Lava Grey Metallic • 1280mm)", price: 18999, mrp: 30000, colorHex: "#52525b", image: "images/atomberg/emperion-magna-lava-grey.jpg" },
-      { label: "Pearl White", skuName: "Atomberg Emperion Magna Smart Ceiling Fan (Pearl White Matte • 1280mm)", price: 18999, mrp: 30000, colorHex: "#f5f5f7", image: "images/atomberg/emperion-magna-pearl-white.jpg" }
+      { label: "Lava Grey", skuName: "Atomberg Emperion Magna Smart Ceiling Fan (Lava Grey Metallic • 1280mm)", price: 18999, mrp: 29000, colorHex: "#52525b", image: "images/atomberg/emperion-magna-lava-grey.jpg" },
+      { label: "Pearl White", skuName: "Atomberg Emperion Magna Smart Ceiling Fan (Pearl White Matte • 1280mm)", price: 18999, mrp: 29000, colorHex: "#f5f5f7", image: "images/atomberg/emperion-magna-pearl-white.jpg" }
     ],
     specs: [
       "Sweep Size: 1280mm Luxury Span",
