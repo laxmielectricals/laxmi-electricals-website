@@ -13,7 +13,10 @@ window.SHOP_CONFIG = {
   phoneDisplay: "+91 98193 05636",
   email: "laxmielectricals0909@gmail.com",
   address: "166/72 Vishwanath Bldg, Ground Floor, Lohar Chawl, Mumbai: 400002",
-  hours: "Mon – Sat: 11:00 AM – 8:30 PM",
+  hours: "Mon – Sat: 11:00 AM – 6:30 PM (Sun Closed)",
   deliveryNote: "Same-day local dispatch • 100% genuine ISI-certified brands",
+  googleMapsUrl: "https://www.google.com/maps/place/Laxmi+Electricals/data=!4m2!3m1!1s0x0:0x4484b15125eb2fe2",
+  instagramUrl: "https://www.instagram.com/laxmi_electricals09/",
+  siteUrl: "https://laxmi-electricals.netlify.app/",
   currency: "₹"
 };

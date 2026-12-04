@@ -253,6 +253,72 @@ a {
 }
 
 /* ==========================================================================
+   LOCAL STORE IDENTITY & SEO HEADER
+   ========================================================================== */
+.store-hero-bar {
+  background: var(--bg-white);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 28px 0;
+}
+
+.store-hero-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 28px;
+}
+
+.store-hero-main {
+  max-width: 680px;
+}
+
+.store-hero-kicker {
+  margin: 0 0 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--apple-blue);
+}
+
+.store-hero-title {
+  margin: 0;
+  font-size: clamp(26px, 3.2vw, 38px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: var(--ink-primary);
+}
+
+.store-hero-title span {
+  color: var(--ink-secondary);
+  font-weight: 600;
+}
+
+.store-hero-desc {
+  margin: 8px 0 0;
+  font-size: 15px;
+  color: var(--ink-secondary);
+  line-height: 1.5;
+}
+
+.store-quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn-outline-subtle {
+  background: var(--bg-light);
+  color: var(--ink-primary);
+  border-color: rgba(0, 0, 0, 0.12);
+}
+
+.btn-outline-subtle:hover {
+  background: #e8e8ed;
+}
+
+/* ==========================================================================
    APPLE-STYLE FULL-BLEED HERO SECTIONS
    ========================================================================== */
 .hero-section {
@@ -913,6 +979,62 @@ a {
 }
 
 /* ==========================================================================
+   FREQUENTLY ASKED QUESTIONS (LOCAL SEO)
+   ========================================================================== */
+.faq-section {
+  padding: 64px 0 12px;
+  background: var(--bg-white);
+}
+
+.faq-list {
+  margin-top: 26px;
+  display: grid;
+  gap: 12px;
+}
+
+.faq-item {
+  background: var(--bg-light);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 18px 22px;
+}
+
+.faq-item summary {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink-primary);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--ink-secondary);
+  line-height: 1;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-item p {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: var(--ink-secondary);
+  line-height: 1.6;
+}
+
+/* ==========================================================================
    STORE CONTACT BANNER
    ========================================================================== */
 .store-banner-section {
@@ -1332,7 +1454,7 @@ a {
 .floating-wa-btn {
   position: fixed;
   right: 22px;
-  bottom: 22px;
+  bottom: 76px;
   z-index: 900;
   border: none;
   border-radius: var(--radius-pill);

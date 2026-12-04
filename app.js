@@ -721,6 +721,8 @@
     document.getElementById("generalWhatsappBtn").addEventListener("click", sendGeneralInquiry);
     document.getElementById("floatingWaBtn").addEventListener("click", sendGeneralInquiry);
     document.getElementById("footerWhatsappBtn").addEventListener("click", sendGeneralInquiry);
+    const heroWaBtn = document.getElementById("heroWhatsappBtn");
+    if (heroWaBtn) heroWaBtn.addEventListener("click", sendGeneralInquiry);
 
     // Escape key closes overlays
     document.addEventListener("keydown", (e) => {

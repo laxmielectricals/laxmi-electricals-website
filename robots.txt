@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laxmi-electricals.netlify.app/sitemap.xml
