@@ -620,7 +620,7 @@ window.PRODUCTS = [
     name: "POLYCABPRIMMA LF-FR 0.75 Sq. MM",
     brand: "Polycab",
     series: "Polycab Primma",
-    category: "Wires & MCB",
+    category: "Wires",
     badge: "LF-FR • 90m",
     tagline: "90 Meters • Lead-Free Flame Retardant electrolytic copper house wire.",
     description:
@@ -647,7 +647,7 @@ window.PRODUCTS = [
     name: "POLYCABPRIMMA LF-FR 1 Sq. MM",
     brand: "Polycab",
     series: "Polycab Primma",
-    category: "Wires & MCB",
+    category: "Wires",
     badge: "LF-FR • 90m",
     tagline: "90 Meters • Ideal for lighting & fan circuits with pure copper.",
     description:
@@ -675,7 +675,7 @@ window.PRODUCTS = [
     name: "POLYCABPRIMMA LF-FR 1.5 Sq. MM",
     brand: "Polycab",
     series: "Polycab Primma",
-    category: "Wires & MCB",
+    category: "Wires",
     badge: "Bestseller • 90m",
     tagline: "90 Meters • Most popular gauge for 6A sockets & room circuits.",
     description:
@@ -703,7 +703,7 @@ window.PRODUCTS = [
     name: "POLYCABPRIMMA LF-FR 2.5 Sq. MM",
     brand: "Polycab",
     series: "Polycab Primma",
-    category: "Wires & MCB",
+    category: "Wires",
     badge: "LF-FR • 90m",
     tagline: "90 Meters • Heavy-duty wiring for 16A power points & appliances.",
     description:
@@ -730,7 +730,7 @@ window.PRODUCTS = [
     name: "POLYCABPRIMMA LF-FR 4 Sq. MM",
     brand: "Polycab",
     series: "Polycab Primma",
-    category: "Wires & MCB",
+    category: "Wires",
     badge: "LF-FR • 90m",
     tagline: "90 Meters • High-load mains, AC lines & inverter sub-mains.",
     description:
@@ -757,7 +757,7 @@ window.PRODUCTS = [
     name: "POLYCABPRIMMA LF-FR 6 Sq. MM",
     brand: "Polycab",
     series: "Polycab Primma",
-    category: "Wires & MCB",
+    category: "Wires",
     badge: "LF-FR • 90m",
     tagline: "90 Meters • Heavy main supply & commercial DB feeder wire.",
     description:
@@ -783,7 +783,7 @@ window.PRODUCTS = [
     id: "proguard-mcb-rccb",
     name: "ProGuard MCB & RCCB Unit",
     brand: "Schneider / L&T / Havells",
-    category: "Wires & MCB",
+    category: "MCB",
     badge: "ISI Certified",
     tagline: "Instant trip response against overload, short-circuit & leakage.",
     description:
@@ -800,29 +800,6 @@ window.PRODUCTS = [
       "Trip Curve: C-Curve Residential & Motor",
       "Contact Position: True Red/Green Flag",
       "Warranty: 5 Years"
-    ]
-  },
-  {
-    id: "voltcore-pure-inverter",
-    name: "VoltCore Pure Sine Inverter",
-    brand: "Luminous / Microtek",
-    category: "Power Backup",
-    badge: "Bestseller",
-    tagline: "Silent pure sine-wave backup safe for TVs, Wi-Fi & laptops.",
-    description:
-      "Microprocessor-controlled DSP pure sine-wave UPS with rapid 12ms switchover, intelligent multi-stage battery charging, and clear digital load readout.",
-    image: "images/product-inverter.jpg",
-    cardTheme: "light",
-    variants: [
-      { label: "900VA / 12V Home", price: 5490, mrp: 6990 },
-      { label: "1100VA / 12V Smart Pro", price: 6290, mrp: 7890 },
-      { label: "1650VA / 24V Heavy Load", price: 8990, mrp: 11200 }
-    ],
-    specs: [
-      "Waveform: 100% Pure Sine Wave",
-      "Switchover Time: < 12ms UPS Mode",
-      "Battery Support: Tubular / Flat / SMF",
-      "Warranty: 24 Months On-Site"
     ]
   },
   {
