@@ -111,13 +111,21 @@
 
   function buildSingleProductMessage(product, variant, qty = 1) {
     const total = variant.price * qty;
+    const itemLines = variant.skuName
+      ? [
+          `• *Product:* ${variant.skuName}`,
+          `• *Brand:* ${product.brand}`
+        ]
+      : [
+          `• *Product:* ${product.name}`,
+          `• *Brand:* ${product.brand}`,
+          `• *Variant:* ${variant.label}`
+        ];
     return [
       `Hello *${CONFIG.shopName || "Laxmi Electricals"}*,`,
       `I would like to order / enquire about:`,
       ``,
-      `• *Product:* ${product.name}`,
-      `• *Brand:* ${product.brand}`,
-      `• *Variant:* ${variant.label}`,
+      ...itemLines,
       `• *Quantity:* ${qty}`,
       `• *Listed Price:* ${formatCurrency(variant.price)} each (Total: ${formatCurrency(total)})`,
       ``,
@@ -167,15 +175,19 @@
   function getFilteredProducts() {
     const query = state.search.trim().toLowerCase();
     let list = PRODUCTS.filter((p) => {
-      const catMatch = state.category === "All" || p.category === state.category;
+      const catMatch =
+        state.category === "All" ||
+        p.category === state.category ||
+        p.series === state.category;
       if (!catMatch) return false;
       if (!query) return true;
       const haystack = [
         p.name,
         p.brand,
+        p.series || "",
         p.category,
         p.tagline,
-        ...p.variants.map((v) => v.label)
+        ...p.variants.map((v) => `${v.label} ${v.skuName || ""}`)
       ]
         .join(" ")
         .toLowerCase();
@@ -220,12 +232,12 @@
 
       // Stage
       const stage = document.createElement("div");
-      stage.className = "product-stage";
+      stage.className = `product-stage${product.stageContain ? " is-contain" : ""}`;
       stage.addEventListener("click", () => openProductModal(product.id));
 
       const img = document.createElement("img");
-      img.src = product.image;
-      img.alt = product.name;
+      img.src = variant.image || product.image;
+      img.alt = variant.skuName || product.name;
       img.loading = "lazy";
       stage.appendChild(img);
 
@@ -259,7 +271,13 @@
         const pill = document.createElement("button");
         pill.type = "button";
         pill.className = `variant-pill${idx === activeIdx ? " active" : ""}`;
-        pill.textContent = v.label;
+        if (v.colorHex) {
+          const dot = document.createElement("span");
+          dot.className = "color-dot";
+          dot.style.backgroundColor = v.colorHex;
+          pill.appendChild(dot);
+        }
+        pill.appendChild(document.createTextNode(v.label));
         pill.addEventListener("click", () => {
           state.selectedVariants[product.id] = idx;
           renderCatalog();
@@ -357,8 +375,9 @@
         productId,
         name: product.name,
         brand: product.brand,
-        image: product.image,
+        image: variant.image || product.image,
         variantLabel: variant.label,
+        skuName: variant.skuName || "",
         price: variant.price,
         qty
       });
@@ -502,8 +521,9 @@
     const variant = product.variants[activeIdx] || product.variants[0];
 
     modalMediaStage.classList.toggle("is-dark", product.cardTheme === "dark");
-    modalImage.src = product.image;
-    modalImage.alt = product.name;
+    modalMediaStage.classList.toggle("is-contain", Boolean(product.stageContain));
+    modalImage.src = variant.image || product.image;
+    modalImage.alt = variant.skuName || product.name;
     modalBadge.textContent = product.badge || "";
     modalBadge.hidden = !product.badge;
     modalBrand.textContent = product.brand;
@@ -516,7 +536,13 @@
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = `variant-pill${idx === activeIdx ? " active" : ""}`;
-      btn.textContent = v.label;
+      if (v.colorHex) {
+        const dot = document.createElement("span");
+        dot.className = "color-dot";
+        dot.style.backgroundColor = v.colorHex;
+        btn.appendChild(dot);
+      }
+      btn.appendChild(document.createTextNode(v.label));
       btn.addEventListener("click", () => {
         state.selectedVariants[product.id] = idx;
         renderModalContent();
@@ -699,7 +725,8 @@
       const lines = state.bag.map((item, idx) => {
         const lineSum = item.price * item.qty;
         total += lineSum;
-        return `${idx + 1}. *${item.name}* (${item.variantLabel}) × ${item.qty} = ${formatCurrency(lineSum)}`;
+        const label = item.skuName ? `*${item.skuName}*` : `*${item.name}* (${item.variantLabel})`;
+        return `${idx + 1}. ${label} × ${item.qty} = ${formatCurrency(lineSum)}`;
       });
       const msg = [
         `Hello *${CONFIG.shopName || "Laxmi Electricals"}*,`,
