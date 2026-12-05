@@ -73,7 +73,8 @@
   // =========================================================================
   function formatCurrency(amount) {
     const symbol = CONFIG.currency || "₹";
-    return symbol + Number(amount || 0).toLocaleString("en-IN");
+    const rounded = Math.round(Number(amount || 0) * 100) / 100;
+    return symbol + rounded.toLocaleString("en-IN", { maximumFractionDigits: 2 });
   }
 
   function loadBag() {
