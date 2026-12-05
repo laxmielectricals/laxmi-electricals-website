@@ -780,26 +780,286 @@ window.PRODUCTS = [
     ]
   },
   {
-    id: "proguard-mcb-rccb",
-    name: "ProGuard MCB & RCCB Unit",
-    brand: "Schneider / L&T / Havells",
+    id: "anchor-sp-mcb",
+    name: "Anchor SP 'C' Curve MCB",
+    brand: "Anchor",
     category: "MCB",
-    badge: "ISI Certified",
-    tagline: "Instant trip response against overload, short-circuit & leakage.",
+    badge: "45% OFF • Incl. GST",
+    tagline: "6A–63A Single Pole 'C' curve MCB (6kA / 10kA) • Incl. 18% GST.",
     description:
-      "DIN-rail modular circuit protection engineered with arc-chute chambers and dual-terminal clamp jaws for cool, reliable electrical distribution.",
-    image: "images/product-mcb.jpg",
-    cardTheme: "dark",
+      "Anchor Single Pole 'C' curve miniature circuit breaker for lighting and socket circuit overload & short-circuit protection (6kA up to 32A; 10kA for 40A & 63A).",
+    image: "images/anchor/anchor-sp-mcb.webp",
+    stageContain: true,
+    cardTheme: "light",
     variants: [
-      { label: "16A / 20A Single Pole MCB", price: 245, mrp: 320 },
-      { label: "32A Double Pole Isolator", price: 540, mrp: 690 },
-      { label: "40A 30mA RCCB Safety", price: 2390, mrp: 2950 }
+      { label: "6A (6kA)", skuName: "Anchor 6A SP 'C' 6kA MCB", price: 162.84, mrp: 251 },
+      { label: "10A (6kA)", skuName: "Anchor 10A SP 'C' 6kA MCB", price: 162.84, mrp: 251 },
+      { label: "16A (6kA)", skuName: "Anchor 16A SP 'C' 6kA MCB", price: 162.84, mrp: 251 },
+      { label: "20A (6kA)", skuName: "Anchor 20A SP 'C' 6kA MCB", price: 162.84, mrp: 251 },
+      { label: "25A (6kA)", skuName: "Anchor 25A SP 'C' 6kA MCB", price: 162.84, mrp: 251 },
+      { label: "32A (6kA)", skuName: "Anchor 32A SP 'C' 6kA MCB", price: 162.84, mrp: 251 },
+      { label: "40A (10kA)", skuName: "Anchor 40A SP 'C' 10kA MCB", price: 455.48, mrp: 701 },
+      { label: "63A (10kA)", skuName: "Anchor 63A SP 'C' 10kA MCB", price: 513.3, mrp: 790 }
     ],
     specs: [
-      "Breaking Capacity: 10kA IEC 60898-1",
-      "Trip Curve: C-Curve Residential & Motor",
-      "Contact Position: True Red/Green Flag",
-      "Warranty: 5 Years"
+      "Pole: Single Pole (SP) • Curve 'C'",
+      "Breaking Capacity: 6kA (6A–32A) / 10kA (40A–63A)",
+      "Price: Inclusive of 18% GST",
+      "Brand: Anchor Genuine"
+    ]
+  },
+  {
+    id: "anchor-spn-mcb",
+    name: "Anchor SPN (DP) 'C' Curve MCB",
+    brand: "Anchor",
+    category: "MCB",
+    badge: "45% OFF • Incl. GST",
+    tagline: "6A–63A Double Pole (SPN) MCB (6kA / 10kA) • Incl. 18% GST.",
+    description:
+      "Anchor SPN / Double Pole 'C' curve MCB for phase + neutral isolation and protection on main lines, ACs, and geysers.",
+    image: "images/anchor/anchor-spn-mcb.webp",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "6A (6kA)", skuName: "Anchor 6A SPN (DP) 'C' 6kA MCB", price: 573.48, mrp: 883 },
+      { label: "10A (6kA)", skuName: "Anchor 10A SPN (DP) 'C' 6kA MCB", price: 573.48, mrp: 883 },
+      { label: "16A (6kA)", skuName: "Anchor 16A SPN (DP) 'C' 6kA MCB", price: 573.48, mrp: 883 },
+      { label: "20A (6kA)", skuName: "Anchor 20A SPN (DP) 'C' 6kA MCB", price: 573.48, mrp: 883 },
+      { label: "25A (6kA)", skuName: "Anchor 25A SPN (DP) 'C' 6kA MCB", price: 573.48, mrp: 883 },
+      { label: "32A (6kA)", skuName: "Anchor 32A SPN (DP) 'C' 6kA MCB", price: 573.48, mrp: 883 },
+      { label: "40A (10kA)", skuName: "Anchor 40A SPN (DP) 'C' 10kA MCB", price: 969.96, mrp: 1493 },
+      { label: "63A (10kA)", skuName: "Anchor 63A SPN (DP) 'C' 10kA MCB", price: 1111.56, mrp: 1711 }
+    ],
+    specs: [
+      "Pole: SPN / Double Pole (DP) • Curve 'C'",
+      "Breaking Capacity: 6kA (6A–32A) / 10kA (40A–63A)",
+      "Price: Inclusive of 18% GST",
+      "Brand: Anchor Genuine"
+    ]
+  },
+  {
+    id: "anchor-tp-mcb",
+    name: "Anchor TP 'C' 10kA MCB",
+    brand: "Anchor",
+    category: "MCB",
+    badge: "10kA • 45% OFF",
+    tagline: "10A–63A Triple Pole 10kA 'C' curve MCB • Incl. 18% GST.",
+    description:
+      "Anchor Triple Pole (TP) 10kA 'C' curve MCB engineered for three-phase motors, machinery, and commercial distribution panels.",
+    image: "images/anchor/anchor-tp-mcb.webp",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "10A (10kA)", skuName: "Anchor 10A TP 'C' 10kA MCB", price: 1087.96, mrp: 1675 },
+      { label: "32A (10kA)", skuName: "Anchor 32A TP 'C' 10kA MCB", price: 1087.96, mrp: 1675 },
+      { label: "40A (10kA)", skuName: "Anchor 40A TP 'C' 10kA MCB", price: 1731.06, mrp: 2667 },
+      { label: "63A (10kA)", skuName: "Anchor 63A TP 'C' 10kA MCB", price: 1846.7, mrp: 2845 }
+    ],
+    specs: [
+      "Pole: Triple Pole (TP) • Curve 'C'",
+      "Breaking Capacity: 10kA",
+      "Price: Inclusive of 18% GST",
+      "Brand: Anchor Genuine"
+    ]
+  },
+  {
+    id: "anchor-tpn-mcb",
+    name: "Anchor TPN (FP) 'C' 10kA MCB",
+    brand: "Anchor",
+    category: "MCB",
+    badge: "10kA • 45% OFF",
+    tagline: "32A–63A Four Pole (TPN) 10kA 'C' curve MCB • Incl. 18% GST.",
+    description:
+      "Anchor Four Pole (TPN) 10kA 'C' curve MCB providing simultaneous 3-phase + neutral switching and fault protection.",
+    image: "images/anchor/anchor-tpn-mcb.webp",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "32A (10kA)", skuName: "Anchor 32A TPN (FP) 'C' 10kA MCB", price: 1392.4, mrp: 2144 },
+      { label: "40A (10kA)", skuName: "Anchor 40A TPN (FP) 'C' 10kA MCB", price: 2027.24, mrp: 3122 },
+      { label: "63A (10kA)", skuName: "Anchor 63A TPN (FP) 'C' 10kA MCB", price: 2118.1, mrp: 3262 }
+    ],
+    specs: [
+      "Pole: TPN / Four Pole (FP) • Curve 'C'",
+      "Breaking Capacity: 10kA",
+      "Price: Inclusive of 18% GST",
+      "Brand: Anchor Genuine"
+    ]
+  },
+  {
+    id: "anchor-dp-changeover",
+    name: "Anchor DP MCB Changeover",
+    brand: "Anchor",
+    category: "MCB",
+    badge: "42% OFF • Incl. GST",
+    tagline: "25A–63A Double Pole DIN-rail MCB Changeover • Incl. 18% GST.",
+    description:
+      "Anchor Double Pole modular MCB changeover switch for safe manual switching between mains supply and generator/inverter backup.",
+    image: "images/anchor/anchor-dp-changeover.webp",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "25A DP", skuName: "Anchor 25A DP MCB Changeover", price: 948.72, mrp: 1385 },
+      { label: "40A DP", skuName: "Anchor 40A DP MCB Changeover", price: 1200.06, mrp: 1752 },
+      { label: "63A DP", skuName: "Anchor 63A DP MCB Changeover", price: 1832.54, mrp: 2676 }
+    ],
+    specs: [
+      "Pole: Double Pole (DP) Changeover",
+      "Ratings: 25A / 40A / 63A",
+      "Price: Inclusive of 18% GST",
+      "Brand: Anchor Genuine"
+    ]
+  },
+  {
+    id: "anchor-fp-changeover",
+    name: "Anchor FP MCB Changeover",
+    brand: "Anchor",
+    category: "MCB",
+    badge: "42% OFF • Incl. GST",
+    tagline: "25A–63A Four Pole DIN-rail MCB Changeover • Incl. 18% GST.",
+    description:
+      "Anchor Four Pole (FP) modular MCB changeover switch designed for 3-phase mains-to-generator switching inside distribution boards.",
+    image: "images/anchor/anchor-fp-changeover.webp",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "25A FP", skuName: "Anchor 25A FP MCB Changeover", price: 1928.12, mrp: 2817 },
+      { label: "32A FP", skuName: "Anchor 32A FP MCB Changeover", price: 2384.78, mrp: 3483 },
+      { label: "40A FP", skuName: "Anchor 40A FP MCB Changeover", price: 2916.96, mrp: 4261 },
+      { label: "63A FP", skuName: "Anchor 63A FP MCB Changeover", price: 3522.3, mrp: 5145 }
+    ],
+    specs: [
+      "Pole: Four Pole (FP) Changeover",
+      "Ratings: 25A / 32A / 40A / 63A",
+      "Price: Inclusive of 18% GST",
+      "Brand: Anchor Genuine"
+    ]
+  },
+  {
+    id: "anchor-dp-rccb",
+    name: "Anchor DP RCCB Safety Breaker",
+    brand: "Anchor",
+    category: "MCB",
+    badge: "45% OFF • Incl. GST",
+    tagline: "25A–63A Double Pole RCCB (30mA / 100mA) • Incl. 18% GST.",
+    description:
+      "Anchor Double Pole Residual Current Circuit Breaker protecting homes against electric shock, earth leakage, and fire hazards.",
+    image: "images/anchor/anchor-dp-rccb.webp",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "25A 30mA", skuName: "Anchor 25A 30mA DP RCCB", price: 2752.94, mrp: 4241 },
+      { label: "40A 30mA", skuName: "Anchor 40A 30mA DP RCCB", price: 2745.86, mrp: 4230 },
+      { label: "40A 100mA", skuName: "Anchor 40A 100mA DP RCCB", price: 2752.94, mrp: 4241 },
+      { label: "63A 30mA", skuName: "Anchor 63A 30mA DP RCCB", price: 3931.76, mrp: 6057 },
+      { label: "63A 100mA", skuName: "Anchor 63A 100mA DP RCCB", price: 3863.32, mrp: 5952 }
+    ],
+    specs: [
+      "Pole: Double Pole (DP) RCCB",
+      "Sensitivity: 30mA (Shock) / 100mA (Fire)",
+      "Price: Inclusive of 18% GST",
+      "Brand: Anchor Genuine"
+    ]
+  },
+  {
+    id: "anchor-fp-rccb",
+    name: "Anchor FP RCCB Safety Breaker",
+    brand: "Anchor",
+    category: "MCB",
+    badge: "45% OFF • Incl. GST",
+    tagline: "25A–63A Four Pole RCCB (30mA / 100mA / 300mA) • Incl. 18% GST.",
+    description:
+      "Anchor Four Pole (FP) Residual Current Circuit Breaker for 3-phase residential villas, offices, and commercial earth-leakage protection.",
+    image: "images/anchor/anchor-fp-rccb.webp",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "63A 300mA", skuName: "Anchor 63A 300mA FP RCCB", price: 3922.32, mrp: 6043 },
+      { label: "25A 30mA", skuName: "Anchor 25A 30mA FP RCCB", price: 3647.38, mrp: 5619 },
+      { label: "25A 100mA", skuName: "Anchor 25A 100mA FP RCCB", price: 3509.32, mrp: 5407 },
+      { label: "25A 300mA", skuName: "Anchor 25A 300mA FP RCCB", price: 3509.32, mrp: 5407 },
+      { label: "40A 30mA", skuName: "Anchor 40A 30mA FP RCCB", price: 3627.32, mrp: 5588 },
+      { label: "40A 100mA", skuName: "Anchor 40A 100mA FP RCCB", price: 3518.76, mrp: 5421 },
+      { label: "40A 300mA", skuName: "Anchor 40A 300mA FP RCCB", price: 3518.76, mrp: 5421 },
+      { label: "63A 30mA", skuName: "Anchor 63A 30mA FP RCCB", price: 3986.04, mrp: 6141 },
+      { label: "63A 100mA", skuName: "Anchor 63A 100mA FP RCCB", price: 3804.32, mrp: 6043 }
+    ],
+    specs: [
+      "Pole: Four Pole (FP) RCCB",
+      "Sensitivity: 30mA / 100mA / 300mA",
+      "Price: Inclusive of 18% GST",
+      "Brand: Anchor Genuine"
+    ]
+  },
+  {
+    id: "anchor-pvc-enclosure",
+    name: "Anchor PVC MCB Enclosure Box (1 & 2 Pole)",
+    brand: "Anchor",
+    category: "MCB",
+    badge: "30% OFF • Incl. GST",
+    tagline: "Compact 1 & 2 Pole surface/flush PVC MCB box • Incl. 18% GST.",
+    description:
+      "Anchor flame-retardant PVC MCB enclosure box built for mounting 1-pole or 2-pole MCBs near ACs, geysers, and sub-circuits.",
+    image: "images/anchor/anchor-pvc-enclosure.webp",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "1 & 2 Pole PVC Box", skuName: "Anchor PVC MCB Enclosure Box 1 & 2 Pole", price: 106.2, mrp: 128 }
+    ],
+    specs: [
+      "Capacity: 1 & 2 Pole MCB",
+      "Body: High-Impact Flame-Retardant PVC",
+      "Price: Inclusive of 18% GST",
+      "Brand: Anchor Genuine"
+    ]
+  },
+  {
+    id: "anchor-spn-db",
+    name: "Anchor SPN Double Door DB",
+    brand: "Anchor",
+    category: "MCB",
+    badge: "40% OFF • Incl. GST",
+    tagline: "6 / 8 / 12 / 16 Way SPN Double Door Distribution Board • Incl. GST.",
+    description:
+      "Anchor SPN Double Door Distribution Board (DB) with powder-coated CRCA steel body, insulated busbars, and neutral/earth links.",
+    image: "images/anchor/anchor-spn-db.webp",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "6 Way", skuName: "Anchor 6 Way SPN DD DB", price: 1454.94, mrp: 2055 },
+      { label: "8 Way", skuName: "Anchor 8 Way SPN DD DB", price: 1614.24, mrp: 2279 },
+      { label: "12 Way", skuName: "Anchor 12 Way SPN DD DB", price: 2011.9, mrp: 2842 },
+      { label: "16 Way", skuName: "Anchor 16 Way SPN DD DB", price: 2685.68, mrp: 3793 }
+    ],
+    specs: [
+      "Type: Single Phase & Neutral (SPN) Double Door",
+      "Ways: 6 / 8 / 12 / 16 Way",
+      "Price: Inclusive of 18% GST",
+      "Brand: Anchor Genuine"
+    ]
+  },
+  {
+    id: "anchor-tpn-db",
+    name: "Anchor TPN Double Door DB",
+    brand: "Anchor",
+    category: "MCB",
+    badge: "40% OFF • Incl. GST",
+    tagline: "4 / 6 / 8 Way 3-Phase TPN Double Door DB • Incl. 18% GST.",
+    description:
+      "Anchor 3-Phase TPN Double Door Distribution Board engineered for heavy multi-floor homes, offices, and commercial installations.",
+    image: "images/anchor/anchor-tpn-db.webp",
+    stageContain: true,
+    cardTheme: "light",
+    variants: [
+      { label: "4 Way", skuName: "Anchor 4 Way TPN DD DB", price: 3359.46, mrp: 4745 },
+      { label: "6 Way", skuName: "Anchor 6 Way TPN DD DB", price: 4151.24, mrp: 5862 },
+      { label: "8 Way", skuName: "Anchor 8 Way TPN DD DB", price: 5104.68, mrp: 7209 }
+    ],
+    specs: [
+      "Type: Three Phase & Neutral (TPN) Double Door",
+      "Ways: 4 / 6 / 8 Way",
+      "Price: Inclusive of 18% GST",
+      "Brand: Anchor Genuine"
     ]
   },
   {
