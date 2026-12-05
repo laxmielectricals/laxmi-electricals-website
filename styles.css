@@ -263,6 +263,220 @@ a {
 }
 
 /* ==========================================================================
+   LOCAL STORE IDENTITY & SEO HEADER + CATEGORY LANDING HERO
+   ========================================================================== */
+.store-hero-bar {
+  background: var(--bg-white);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 28px 0;
+}
+
+.store-hero-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 28px;
+}
+
+.store-hero-main {
+  max-width: 720px;
+}
+
+.breadcrumb-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.breadcrumb-nav a {
+  color: var(--apple-blue);
+  font-weight: 500;
+}
+
+.breadcrumb-nav a:hover {
+  text-decoration: underline;
+}
+
+.store-hero-kicker {
+  margin: 0 0 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--apple-blue);
+}
+
+.store-hero-title {
+  margin: 0;
+  font-size: clamp(26px, 3.2vw, 38px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: var(--ink-primary);
+}
+
+.store-hero-title span {
+  color: var(--ink-secondary);
+  font-weight: 600;
+}
+
+.store-hero-desc {
+  margin: 8px 0 0;
+  font-size: 15px;
+  color: var(--ink-secondary);
+  line-height: 1.55;
+}
+
+.store-quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ==========================================================================
+   CATEGORY DIRECTORY & BUYER GUIDES (LOCAL SEO)
+   ========================================================================== */
+.seo-directory-section {
+  padding: 64px 0;
+  background: var(--bg-white);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.seo-directory-grid {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.seo-directory-card {
+  background: var(--bg-light);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.seo-directory-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.seo-tag {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--apple-blue);
+  background: rgba(0, 113, 227, 0.08);
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+}
+
+.seo-directory-card h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+}
+
+.seo-directory-card p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-secondary);
+  line-height: 1.55;
+}
+
+.seo-directory-card .inline-link {
+  margin-top: auto;
+  margin-left: 0;
+  padding-top: 8px;
+  font-size: 14px;
+}
+
+.guide-section {
+  padding: 56px 0;
+  background: var(--bg-light);
+}
+
+.guide-grid {
+  margin-top: 26px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.guide-card {
+  background: var(--bg-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  padding: 26px 24px;
+}
+
+.guide-card h3 {
+  margin: 0 0 10px;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.guide-card p,
+.guide-card li {
+  font-size: 14px;
+  color: var(--ink-secondary);
+  line-height: 1.6;
+}
+
+.guide-card ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+
+.guide-table-wrap {
+  margin-top: 22px;
+  overflow-x: auto;
+  background: var(--bg-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+}
+
+.guide-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  text-align: left;
+}
+
+.guide-table th,
+.guide-table td {
+  padding: 13px 18px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.guide-table th {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-secondary);
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.guide-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* ==========================================================================
    APPLE-STYLE FULL-BLEED HERO SECTIONS
    ========================================================================== */
 .hero-section {
@@ -1069,6 +1283,25 @@ a {
   color: var(--ink-dark-primary);
   border-radius: 24px;
   padding: 48px 44px;
+  display: grid;
+  grid-template-columns: 1.25fr 0.95fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.store-map-embed {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--border-dark);
+  background: #141418;
+  min-height: 290px;
+}
+
+.store-map-embed iframe {
+  display: block;
+  width: 100%;
+  height: 310px;
+  border: 0;
 }
 
 .store-kicker {
@@ -1522,6 +1755,15 @@ a {
   }
   .highlights-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+  .seo-directory-grid {
+    grid-template-columns: 1fr;
+  }
+  .guide-grid {
+    grid-template-columns: 1fr;
+  }
+  .store-banner {
+    grid-template-columns: 1fr;
   }
   .modal-grid {
     grid-template-columns: 1fr;

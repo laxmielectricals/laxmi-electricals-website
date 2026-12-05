@@ -6,9 +6,13 @@
   const STORAGE_KEY = "laxmi_electricals_quote_bag_v1";
 
   const PAGE_SIZE = 24;
+  const DEFAULT_CATEGORY = document.body.dataset.defaultCategory || "All";
+  const ALLOWED_CATEGORIES = document.body.dataset.allowedCategories
+    ? document.body.dataset.allowedCategories.split(",").map((s) => s.trim()).filter(Boolean)
+    : null;
 
   const state = {
-    category: "All",
+    category: DEFAULT_CATEGORY,
     series: "All",
     search: "",
     sort: "featured",
@@ -184,6 +188,9 @@
   function getFilteredProducts() {
     const query = state.search.trim().toLowerCase();
     let list = PRODUCTS.filter((p) => {
+      if (ALLOWED_CATEGORIES && !ALLOWED_CATEGORIES.includes(p.category)) {
+        return false;
+      }
       const catMatch =
         state.category === "All" ||
         p.category === state.category ||
@@ -374,11 +381,13 @@
     state.category = category;
     state.series = "All";
     state.visibleLimit = PAGE_SIZE;
-    categoryPills.querySelectorAll(".cat-pill").forEach((pill) => {
-      const isMatch = pill.dataset.category === category;
-      pill.classList.toggle("active", isMatch);
-      pill.setAttribute("aria-selected", String(isMatch));
-    });
+    if (categoryPills) {
+      categoryPills.querySelectorAll(".cat-pill").forEach((pill) => {
+        const isMatch = pill.dataset.category === category;
+        pill.classList.toggle("active", isMatch);
+        pill.setAttribute("aria-selected", String(isMatch));
+      });
+    }
     if (seriesPills) {
       seriesPills.hidden = category !== "Switches";
       seriesPills.querySelectorAll(".series-pill").forEach((pill) => {
@@ -622,11 +631,13 @@
   // =========================================================================
   function bindEvents() {
     // Category pills
-    categoryPills.addEventListener("click", (e) => {
-      const btn = e.target.closest(".cat-pill");
-      if (!btn) return;
-      setCategory(btn.dataset.category);
-    });
+    if (categoryPills) {
+      categoryPills.addEventListener("click", (e) => {
+        const btn = e.target.closest(".cat-pill");
+        if (!btn) return;
+        setCategory(btn.dataset.category);
+      });
+    }
 
     // Switch series sub-filter pills
     if (seriesPills) {
@@ -683,42 +694,52 @@
     function handleSearch(value) {
       state.search = value;
       state.visibleLimit = PAGE_SIZE;
-      if (catalogSearch.value !== value) catalogSearch.value = value;
-      if (navSearchInput.value !== value) navSearchInput.value = value;
+      if (catalogSearch && catalogSearch.value !== value) catalogSearch.value = value;
+      if (navSearchInput && navSearchInput.value !== value) navSearchInput.value = value;
       renderCatalog();
     }
 
-    catalogSearch.addEventListener("input", (e) => handleSearch(e.target.value));
-    navSearchInput.addEventListener("input", (e) => {
-      handleSearch(e.target.value);
-    });
-    navSearchInput.addEventListener("keydown", (e) => {
-      if (e.key === "Enter") {
-        e.preventDefault();
-        document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
-        navSearchTray.hidden = true;
-      }
-    });
+    if (catalogSearch) {
+      catalogSearch.addEventListener("input", (e) => handleSearch(e.target.value));
+    }
+    if (navSearchInput) {
+      navSearchInput.addEventListener("input", (e) => {
+        handleSearch(e.target.value);
+      });
+      navSearchInput.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          const catalogEl = document.getElementById("catalog");
+          if (catalogEl) catalogEl.scrollIntoView({ behavior: "smooth" });
+          if (navSearchTray) navSearchTray.hidden = true;
+        }
+      });
+    }
 
     // Sort
-    catalogSort.addEventListener("change", (e) => {
-      state.sort = e.target.value;
-      state.visibleLimit = PAGE_SIZE;
-      renderCatalog();
-    });
+    if (catalogSort) {
+      catalogSort.addEventListener("change", (e) => {
+        state.sort = e.target.value;
+        state.visibleLimit = PAGE_SIZE;
+        renderCatalog();
+      });
+    }
 
     // Reset filters
-    document.getElementById("resetFiltersBtn").addEventListener("click", () => {
-      state.category = "All";
-      state.series = "All";
-      state.search = "";
-      state.sort = "featured";
-      state.visibleLimit = PAGE_SIZE;
-      catalogSearch.value = "";
-      navSearchInput.value = "";
-      catalogSort.value = "featured";
-      setCategory("All");
-    });
+    const resetFiltersBtn = document.getElementById("resetFiltersBtn");
+    if (resetFiltersBtn) {
+      resetFiltersBtn.addEventListener("click", () => {
+        state.category = DEFAULT_CATEGORY;
+        state.series = "All";
+        state.search = "";
+        state.sort = "featured";
+        state.visibleLimit = PAGE_SIZE;
+        if (catalogSearch) catalogSearch.value = "";
+        if (navSearchInput) navSearchInput.value = "";
+        if (catalogSort) catalogSort.value = "featured";
+        setCategory(DEFAULT_CATEGORY);
+      });
+    }
 
     // Search Tray toggle
     searchToggleBtn.addEventListener("click", () => {
@@ -827,7 +848,11 @@
 
   // Boot
   hydrateShopInfo();
-  renderCatalog();
+  if (DEFAULT_CATEGORY !== "All") {
+    setCategory(DEFAULT_CATEGORY);
+  } else {
+    renderCatalog();
+  }
   renderBag();
   bindEvents();
 })();
