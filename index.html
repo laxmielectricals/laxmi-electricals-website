@@ -371,8 +371,26 @@
           <button class="cat-pill" data-category="MCB" role="tab" aria-selected="false">MCBs &amp; DBs</button>
         </div>
 
+        <!-- Switch Brand / Series Sub-Filters -->
+        <div class="series-pills" id="seriesPills" hidden aria-label="Switch series filter">
+          <button class="series-pill active" data-series="All" type="button">All Switches</button>
+          <button class="series-pill" data-series="Anchor Roma" type="button">Anchor Roma</button>
+          <button class="series-pill" data-series="Anchor Roma Plus" type="button">Anchor Roma Plus</button>
+          <button class="series-pill" data-series="Havells Coral" type="button">Havells Coral</button>
+          <button class="series-pill" data-series="Legrand Allzy" type="button">Legrand Allzy</button>
+          <button class="series-pill" data-series="Legrand Mylinc" type="button">Legrand Mylinc</button>
+          <button class="series-pill" data-series="Hi-Fi Switches" type="button">Hi-Fi Switches</button>
+          <button class="series-pill" data-series="GM G9" type="button">GM G9</button>
+        </div>
+
         <!-- Product Grid (Rendered by app.js) -->
         <div class="product-grid" id="productGrid"></div>
+
+        <!-- Catalog Pagination / Count -->
+        <div class="catalog-footer-bar" id="catalogFooterBar" hidden>
+          <p class="catalog-count-label" id="catalogCountLabel"></p>
+          <button class="btn btn-outline-dark" id="showMoreBtn" type="button">Show More Products</button>
+        </div>
 
         <!-- Empty State -->
         <div class="empty-state" id="emptyState" hidden>

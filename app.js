@@ -5,10 +5,14 @@
   const PRODUCTS = Array.isArray(window.PRODUCTS) ? window.PRODUCTS : [];
   const STORAGE_KEY = "laxmi_electricals_quote_bag_v1";
 
+  const PAGE_SIZE = 24;
+
   const state = {
     category: "All",
+    series: "All",
     search: "",
     sort: "featured",
+    visibleLimit: PAGE_SIZE,
     selectedVariants: {}, // { productId: variantIndex }
     bag: loadBag(),
     modalProductId: null,
@@ -27,6 +31,10 @@
   const navSearchInput = document.getElementById("navSearchInput");
   const catalogSort = document.getElementById("catalogSort");
   const categoryPills = document.getElementById("categoryPills");
+  const seriesPills = document.getElementById("seriesPills");
+  const catalogFooterBar = document.getElementById("catalogFooterBar");
+  const catalogCountLabel = document.getElementById("catalogCountLabel");
+  const showMoreBtn = document.getElementById("showMoreBtn");
 
   const searchToggleBtn = document.getElementById("searchToggleBtn");
   const navSearchTray = document.getElementById("navSearchTray");
@@ -181,6 +189,9 @@
         p.category === state.category ||
         p.series === state.category;
       if (!catMatch) return false;
+      if (state.category === "Switches" && state.series !== "All" && p.series !== state.series) {
+        return false;
+      }
       if (!query) return true;
       const haystack = [
         p.name,
@@ -214,13 +225,25 @@
 
     if (items.length === 0) {
       emptyState.hidden = false;
+      if (catalogFooterBar) catalogFooterBar.hidden = true;
       return;
     }
     emptyState.hidden = true;
 
+    const visibleItems = items.slice(0, state.visibleLimit);
+    if (catalogFooterBar && catalogCountLabel && showMoreBtn) {
+      catalogFooterBar.hidden = false;
+      catalogCountLabel.textContent = `Showing ${visibleItems.length} of ${items.length} products`;
+      const remaining = items.length - visibleItems.length;
+      showMoreBtn.hidden = remaining <= 0;
+      if (remaining > 0) {
+        showMoreBtn.textContent = `Show ${Math.min(PAGE_SIZE, remaining)} More (${remaining} remaining)`;
+      }
+    }
+
     const fragment = document.createDocumentFragment();
 
-    items.forEach((product) => {
+    visibleItems.forEach((product) => {
       const activeIdx = state.selectedVariants[product.id] || 0;
       const variant = product.variants[activeIdx] || product.variants[0];
       const savingsPct =
@@ -349,11 +372,30 @@
 
   function setCategory(category) {
     state.category = category;
+    state.series = "All";
+    state.visibleLimit = PAGE_SIZE;
     categoryPills.querySelectorAll(".cat-pill").forEach((pill) => {
       const isMatch = pill.dataset.category === category;
       pill.classList.toggle("active", isMatch);
       pill.setAttribute("aria-selected", String(isMatch));
     });
+    if (seriesPills) {
+      seriesPills.hidden = category !== "Switches";
+      seriesPills.querySelectorAll(".series-pill").forEach((pill) => {
+        pill.classList.toggle("active", pill.dataset.series === "All");
+      });
+    }
+    renderCatalog();
+  }
+
+  function setSeries(series) {
+    state.series = series;
+    state.visibleLimit = PAGE_SIZE;
+    if (seriesPills) {
+      seriesPills.querySelectorAll(".series-pill").forEach((pill) => {
+        pill.classList.toggle("active", pill.dataset.series === series);
+      });
+    }
     renderCatalog();
   }
 
@@ -586,6 +628,23 @@
       setCategory(btn.dataset.category);
     });
 
+    // Switch series sub-filter pills
+    if (seriesPills) {
+      seriesPills.addEventListener("click", (e) => {
+        const btn = e.target.closest(".series-pill");
+        if (!btn) return;
+        setSeries(btn.dataset.series);
+      });
+    }
+
+    // Show more pagination button
+    if (showMoreBtn) {
+      showMoreBtn.addEventListener("click", () => {
+        state.visibleLimit += PAGE_SIZE;
+        renderCatalog();
+      });
+    }
+
     // Navbar & Footer category links
     document.querySelectorAll("[data-nav-category]").forEach((link) => {
       link.addEventListener("click", () => {
@@ -623,6 +682,7 @@
     // Search inputs (synced)
     function handleSearch(value) {
       state.search = value;
+      state.visibleLimit = PAGE_SIZE;
       if (catalogSearch.value !== value) catalogSearch.value = value;
       if (navSearchInput.value !== value) navSearchInput.value = value;
       renderCatalog();
@@ -643,14 +703,17 @@
     // Sort
     catalogSort.addEventListener("change", (e) => {
       state.sort = e.target.value;
+      state.visibleLimit = PAGE_SIZE;
       renderCatalog();
     });
 
     // Reset filters
     document.getElementById("resetFiltersBtn").addEventListener("click", () => {
       state.category = "All";
+      state.series = "All";
       state.search = "";
       state.sort = "featured";
+      state.visibleLimit = PAGE_SIZE;
       catalogSearch.value = "";
       navSearchInput.value = "";
       catalogSort.value = "featured";
